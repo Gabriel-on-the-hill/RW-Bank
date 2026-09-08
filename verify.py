@@ -1,13 +1,24 @@
 """
-Verify integrity of the four R&W question banks.
+Verify integrity of the R&W question banks — the four core banks and the four
+extension banks that append to them.
 
 Checks every question for:
   1. Answer letter is A, B, C, or D.
   2. Exactly 4 options, labeled A./B./C./D. in order.
   3. The explanation text agrees with the `answer` field
      (looks for "Choice X is the best answer" / "Choice X is correct").
-  4. No duplicate IDs within a bank or across banks.
+  4. No duplicate IDs — within a file or anywhere across all eight.
   5. Required fields present and non-empty.
+  6. Every referenced `image` file actually exists in assets/.
+  7. `difficultyStatus` is one of the values the page knows how to render.
+
+The extension banks are parsed too, and they need a different parser: each one
+ends with `questionBank_X.push(...questionBank_X_EXT);` after the array literal,
+which the original "everything after the = is JSON" approach choked on.
+
+Extension questions carry classifier-assigned difficulty (`difficultyStatus:
+"provisional"`). That is not an error and is not reported as one — the page
+labels them so a tutor can see which difficulties are a guess.
 """
 
 import json, re, sys, os
@@ -15,32 +26,72 @@ import json, re, sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 FILES = [
-    ('CON', 'data-conventions.js',         'questionBank_CON'),
-    ('CS',  'data-craft-structure.js',     'questionBank_CS'),
-    ('EOI', 'data-expression-of-ideas.js', 'questionBank_EOI'),
-    ('II',  'data-info-ideas.js',          'questionBank_II'),
+    ('CON', 'data-conventions.js',             'questionBank_CON',     False),
+    ('CS',  'data-craft-structure.js',         'questionBank_CS',      False),
+    ('EOI', 'data-expression-of-ideas.js',     'questionBank_EOI',     False),
+    ('II',  'data-info-ideas.js',              'questionBank_II',      False),
+    ('CON+', 'data-conventions-ext.js',         'questionBank_CON_EXT', True),
+    ('CS+',  'data-craft-structure-ext.js',     'questionBank_CS_EXT',  True),
+    ('EOI+', 'data-expression-of-ideas-ext.js', 'questionBank_EOI_EXT', True),
+    ('II+',  'data-info-ideas-ext.js',          'questionBank_II_EXT',  True),
 ]
 
 REQUIRED = ['id', 'question', 'options', 'answer']
+VALID_STATUS = (None, 'confirmed', 'provisional')
+
+
+def extract_array(text, varname):
+    """Return the array literal that follows `const <varname> =`.
+
+    Scans to the bracket that closes it rather than assuming the array runs to
+    the end of the file — the -ext files have a push() statement after it.
+    Skips brackets that appear inside string literals.
+    """
+    m = re.search(r'\bconst\s+' + re.escape(varname) + r'\s*=\s*', text)
+    if not m:
+        raise ValueError(f"Could not find 'const {varname} ='")
+    start = text.index('[', m.end())
+    depth, i, in_str, esc = 0, start, False, False
+    while i < len(text):
+        ch = text[i]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == '\\':
+                esc = True
+            elif ch == in_str:
+                in_str = False
+        elif ch in '"\'':
+            in_str = ch
+        elif ch in '[{':
+            depth += 1
+        elif ch in ']}':
+            depth -= 1
+            if depth == 0:
+                return text[start:i + 1]
+        i += 1
+    raise ValueError(f"Unterminated array literal for {varname}")
+
 
 def load_bank(path, varname):
     with open(os.path.join(HERE, path), encoding='utf-8') as f:
         text = f.read()
-    m = re.match(r'^\s*const\s+' + re.escape(varname) + r'\s*=\s*', text)
-    if not m:
-        raise SystemExit(f"Could not find 'const {varname} =' in {path}")
-    body = text[m.end():].strip()
-    if body.endswith(';'):
-        body = body[:-1].strip()
+    body = extract_array(text, varname)
     body = re.sub(r',(\s*[}\]])', r'\1', body)  # tolerate trailing commas
     return json.loads(body)
+
 
 issues = []
 warnings = []
 all_ids = {}        # id -> (bank, index)
 bank_totals = {}
+images = set()
+provisional_count = 0
 
-for code, path, varname in FILES:
+for code, path, varname, is_ext in FILES:
+    if not os.path.exists(os.path.join(HERE, path)):
+        issues.append(f"MISSING FILE {path} — run update.bat")
+        continue
     try:
         data = load_bank(path, varname)
     except Exception as e:
@@ -71,6 +122,20 @@ for code, path, varname in FILES:
                 if not isinstance(opt, str) or not opt.lstrip().startswith(f"{expected}."):
                     issues.append(f"{loc}: option {j} doesn't start with '{expected}.': {str(opt)[:80]!r}")
 
+        status = q.get('difficultyStatus')
+        if status not in VALID_STATUS:
+            issues.append(f"{loc}: unknown difficultyStatus {status!r}")
+        if status == 'provisional':
+            provisional_count += 1
+        if is_ext and status != 'provisional':
+            warnings.append(f"{loc}: extension question without difficultyStatus='provisional'")
+
+        img = q.get('image')
+        if img:
+            images.add(img)
+            if not os.path.exists(os.path.join(HERE, img)):
+                issues.append(f"{loc}: image not found on disk: {img}")
+
         expl = q.get('explanation', '') or ''
         m = re.search(r'Choice\s+([A-D])\s+is\s+the\s+(?:best|correct)\s+answer', expl)
         if not m:
@@ -93,12 +158,25 @@ for code, path, varname in FILES:
             issues.append(f"{loc}: duplicate ID across banks — also in {all_ids[qid][0]}[{all_ids[qid][1]}]")
         all_ids[qid] = (code, i)
 
+# An image sitting in assets/ that no question points at is dead weight in the
+# repo, not a broken page — a warning, never an issue.
+assets_dir = os.path.join(HERE, 'assets')
+if os.path.isdir(assets_dir):
+    on_disk = {f"assets/{n}" for n in os.listdir(assets_dir) if n.lower().endswith('.png')}
+    for orphan in sorted(on_disk - images):
+        warnings.append(f"assets: {orphan} is not referenced by any question")
+
 print("=" * 60)
 print("R&W QUESTION BANK INTEGRITY REPORT")
 print("=" * 60)
-for code, _, _ in FILES:
-    print(f"  {code:4s}: {bank_totals.get(code, 0)} questions")
-print(f"  Total: {sum(bank_totals.values())}")
+core = sum(v for k, v in bank_totals.items() if not k.endswith('+'))
+ext = sum(v for k, v in bank_totals.items() if k.endswith('+'))
+for code, path, _, _ in FILES:
+    print(f"  {code:5s}: {bank_totals.get(code, 0):4d}   {path}")
+print(f"  {'':5s}  {'':4s}")
+print(f"  Core: {core}   Extension: {ext}   Total: {core + ext}")
+print(f"  Provisional difficulty: {provisional_count}")
+print(f"  Images referenced: {len(images)}")
 print()
 print(f"Hard issues:   {len(issues)}")
 print(f"Soft warnings: {len(warnings)}  (no cross-check possible — not necessarily wrong)")

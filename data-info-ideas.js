@@ -1,6 +1,7 @@
 const questionBank_II = [
   {
     "id": "0147b080",
+    "image": "assets/coeq_0147b080.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Pyramid Pyramids in Egypt and the Americas\n\n Country Height (meters) Age (years before present)\n\nThe Great Pyramid Mexico 33 2,050 to 2,400\n\nThe Pyramid of Djoser Egypt 60 4,600 to 4,700\n\nThe Pyramid of Sahure Egypt 47 4,400 to 4,500\n\nEl Castillo Belize 40 1,100 to 1,400\n\nA student is writing an essay about four pyramids for a history class and wants to note how long ago each pyramid was built and\nhow tall each pyramid is. Consulting the table, the student finds that el Castillo was built 1,100 to 1,400 years ago and is ______",
@@ -22,9 +23,9 @@ const questionBank_II = [
     "passage": "\"To You\" is an 1856 poem by Walt Whitman. In the poem, Whitman suggests that readers, whom he addresses directly, have not\nfully understood themselves, writing, ______",
     "question": "Which quotation from \"To You\" most effectively illustrates the claim?",
     "options": [
-      "A. \"You have not known what you are, you have slumber'd upon yourself / all your life, / Your eyelids have been the same as",
+      "A. “You have not known what you are, you have slumber’d upon yourself / all your life, / Your eyelids have been the same as / closed most of the time.”",
       "B. \"These immense meadows, these interminable rivers, you are immense / and interminable as they.\"",
-      "C. \"I should have made my way straight to you long ago, / I should have blabb'd nothing but you, I should have chanted nothing /",
+      "C. “I should have made my way straight to you long ago, / I should have blabb’d nothing but you, I should have chanted nothing / / but you.”",
       "D. \"I will leave all and come and make the hymns of you, / None has understood you, but I understand you.\""
     ],
     "answer": "A",
@@ -38,7 +39,7 @@ const questionBank_II = [
     "passage": "Roasted green chiles are a popular ingredient in Southwestern cuisine, but the traditional roasting method of burning propane is\nnot environmentally friendly. To see if solar power could provide a better alternative, engineer Kenneth Armijo and his team roasted\nbatches of green chiles using between 38 and 42 heliostats, which are devices that concentrate sunlight. The team was\nsuccessful in reaching the same roasting temperature used in traditional propane roasting, but they found that propane yielded\nfaster results. While the fastest solar-roasted green chiles took six minutes, batches using propane took only four. Armijo\nhypothesizes that they can reduce the roasting time for solar-roasted green chiles by using more heliostats.",
     "question": "Which finding, if true, would most directly support Armijo's hypothesis?",
     "options": [
-      "A. The temperature inside the roasting drum is distributed more evenly when roasting green chiles with solar power than with",
+      "A. The temperature inside the roasting drum is distributed more evenly when roasting green chiles with solar power than with propane.",
       "B. Attempts to roast green chiles using 50 heliostats yields results in fewer than six minutes.",
       "C. Green chile connoisseurs prefer the flavor of solar-roasted green chiles over the flavor of propane-roasted green chiles.",
       "D. The skins of solar-roasted green chiles are easier to peel than the skins of propane-roasted green chiles."
@@ -49,7 +50,8 @@ const questionBank_II = [
   },
   {
     "id": "a9040290",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_a9040290.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Electricity (in thousands of MWh) Amount of Additional Electricity Wind\n Turbines Could Generate When\n\n Winds Were Stronger Than Forecast\n\n 200\n 175\n 150\n 125\n 100\n 75\n 50\n 25\n\n 0\n  \n\n West Midwest\n\nElectric companies that use wind turbines rely on weather forecasts to predict the maximum amount of power, in megawatt-hours\n(MWh), they can generate using wind so that they can determine how much they'll need to generate from other sources. When\nwinds are stronger than they were forecast to be, however, the predicted maximum amount of electricity wind turbines could\ngenerate will be too low. For example, the graph shows that for the West region, the winds were ______",
     "question": "Which choice most effectively uses data from the graph to complete the example?",
@@ -70,7 +72,7 @@ const questionBank_II = [
     "passage": "Microbes that live in shallow lakes and ponds produce methane, a harmful greenhouse gas. Ecologist Ralf Aben and his team\nwanted to see how different types of shallow-water plants might affect the amount of methane that escapes into the atmosphere.\nAben's team set up some water tanks with soil and microbes from local ponds. Some tanks had a type of underwater plant that\ngrows in the soil called watermilfoil. Other tanks had either duckweed, a type of plant that floats on the water's surface, or algae.\nAben and his team found that tanks with duckweed and algae released higher levels of methane than tanks with watermilfoil did.\nThis finding suggests that ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. the presence of some kinds of underwater plants like watermilfoil helps prevent methane from escaping shallow lakes and",
+      "A. the presence of some kinds of underwater plants like watermilfoil helps prevent methane from escaping shallow lakes and ponds.",
       "B. shallow lakes and ponds release more methane than deeper bodies of water because shallow bodies of water usually have more plants than deep bodies of water do.",
       "C. shallow lakes and ponds are more likely to contain algae than to contain either watermilfoil or duckweed.",
       "D. having a mix of algae, underwater plants, and floating plants is the best way to reduce the amount of methane in shallow lakes and ponds."
@@ -179,7 +181,7 @@ const questionBank_II = [
     "id": "0fc0a773",
     "skill": "Command of Evidence — Textual",
     "difficulty": "Easy",
-    "passage": "The Minneapolis Institute of Art in Minneapolis, Minnesota, has over 90,000 works of art. Digital images of thousands of those\nworks have been put online through the museum's website and the Google Arts & Culture project. One of the images is of\nMississippi Delta, a drawing by Siah Armajani. In a paper, a student claims that putting a work from the museum online increases\nthe number of people who experience that work.",
+    "passage": "The Minneapolis Institute of Art in Minneapolis, Minnesota, has over 90,000 works of art. Digital images of thousands of those\nworks have been put online through the museum's website and the Google Arts & Culture project. One of the images is of\nMississippi Delta, a drawing by Siah Armajani. In a paper, a student claims that <u>putting a work from the museum online increases\nthe number of people who experience that work.</u>",
     "question": "Which finding, if true, would most directly support the underlined claim?",
     "options": [
       "A. The Minneapolis Institute of Art has several works by Siah Armajani.",
@@ -193,6 +195,7 @@ const questionBank_II = [
   },
   {
     "id": "9debe79a",
+    "image": "assets/coeq_9debe79a.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Location Average Temperatures in July in Four Locations in the Navajo Nation\n\n Average highest temperature (Fahrenheit) Average lowest temperature (Fahrenheit)\n\nTeec Nos Pos 94° 65°\n\nCameron 99° 65°\n\nRamah 83° 50°\n\nTuba City 83° 50°\n\nThe Navajo Nation has the largest land area of any tribal nation in the United States: over 27,000 square miles in the Southwest.\nBecause this area is so huge and its communities are located at various elevations, the people of the Navajo Nation can\nexperience different climate conditions depending on where they live. For example, in July, ______",
@@ -225,6 +228,7 @@ const questionBank_II = [
   },
   {
     "id": "30c3aa98",
+    "image": "assets/coeq_30c3aa98.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Yearly copper production Copper Production for\n (in millions of pounds) Three States, 1889-1909\n\n 400\n\n 300\n\n 200\n\n 100\n\n 0 1902 1909\n 1889 Year\n\n Montana\n Arizona\n Michigan\n\nCopper had been mined in the US for thousands of years, but large-scale commercial mining of copper took off starting in the late\n1800s. This was due to several factors. Technological advancements in the mining industry led to improvements in the production\nof copper. This helped the country keep up with the growing number of people wanting to buy copper starting in the 1890s. At the\nsame time, the growth of the railroad system made the transportation of copper in large batches much easier. Several states saw\nrapid growth in the production of this resource, for example: ______",
@@ -257,6 +261,7 @@ const questionBank_II = [
   },
   {
     "id": "4042ff0b",
+    "image": "assets/coeq_4042ff0b.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Comfort Ratings and Temperature-Adjustment Preferences from One\n Survey\n\nParticipant Comfort rating Preferred temperature adjustment\n\n 20 −2 Cooler\n\n 1 1 Cooler\n\n 21 1 Cooler\n\nNan Gao and her team conducted multiple surveys to determine participants' levels of comfort in a room where the temperature\nwas regulated by a commercial climate control system. Participants filled out surveys several times a day to indicate their level of\ncomfort on a scale from −3 (very cold) to +3 (very hot), with 0 indicating neutral (neither warm nor cool), and to indicate how they\nwould prefer the temperature to be adjusted. The table shows three participants' responses in one of the surveys. According to the\ntable, all three participants wanted the room to be cooler, ______",
@@ -289,7 +294,8 @@ const questionBank_II = [
   },
   {
     "id": "a9ac31e4",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_a9ac31e4.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Area (square km) Area of Three Glaciers in the\n 2016 Swiss Glacier Inventory\n 50\n 40\n 30\n 20\n 10\n 0\n\n Glacier\n\n Gorner\n Fiescher\n Unteraar\n\nTo monitor changes to glaciers in Switzerland, the government periodically measures them for features like total area of ice and\nmean ice thickness, which are then reported in the Swiss Glacier Inventory. These measurements can be used to compare the\nglaciers. For example, the Gorner glacier had ______",
     "question": "Which choice most effectively uses data from the graph to complete the example?",
@@ -401,7 +407,8 @@ const questionBank_II = [
   },
   {
     "id": "25b70215",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_25b70215.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Effect of Neighboring Species on Pollinator Visits to Target\n Species\n\nNeighboring species Target species Effect value\n\nVirginia spring beauty star chickweed 0.4853\n\nHimalayan balsam marsh woundwort 0.7905\n\ncommon dandelion cat's ear −0.6254\n\nResearchers Carolina Laura Morales and Anna Traveset gathered data about flowering plants growing alongside each other in\nvarious locations. In each case, the researchers identified one plant as a \"target species\" and a nearby plant as a \"neighboring\nspecies.\" The researchers then calculated a positive or negative value to show how the neighboring species affected pollinator\nvisits to the target species. One example of a neighboring species with a negative effect value is the ______",
     "question": "Which choice most effectively uses data from the table to complete the example?",
@@ -497,6 +504,7 @@ const questionBank_II = [
   },
   {
     "id": "e441da80",
+    "image": "assets/coeq_e441da80.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Number of articles Investigative Articles\n Published in the Albuquerque Journal\n\n from 2010 to 2019\n\n 1,750\n 1,500\n 1,250\n 1,000\n\n 750\n 500\n 250\n\n 0\n 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019\n\n Total\n\nInvestigative journalists research and report about fraud, corruption, public hazards, and more. The graph shows the number of\ninvestigative articles published in the Albuquerque Journal newspaper from 2010 to 2019. According to an analyst, although the\nnumber of investigative articles published in this newspaper has varied significantly over the period shown, the number overall has\nfallen since 2010.",
@@ -518,7 +526,7 @@ const questionBank_II = [
     "passage": "A museum curator is writing a biographical statement about Trinidadian-born Chinese dancer, choreographer, and teacher Dai\nAilian for a new exhibit on Chinese dance. The curator claims that some of the pieces Dai created shortly after arriving in mainland\nChina in 1941, such as the solo dance Yao Drum, reflect a desire to represent the dances of local communities Dai visited during\nher travels through China.",
     "question": "Which quotation from a work by a dance historian would be the most effective evidence for the curator to include in support of this\nclaim?",
     "options": [
-      "A. \"There is no sound or music accompanying Dai's movements in Yao Drum, aside from the sounds of drumsticks beating",
+      "A. “There is no sound or music accompanying Dai’s movements in Yao Drum, aside from the sounds of drumsticks beating against a drum and against each other.”",
       "B. \"Unlike some of the works Dai created in the early 1940s, Yao Drum does not feature a narrative structure, humorous elements, or references to real-life events.\"",
       "C. \"Yao Drum was inspired by a ceremonial dance Dai witnessed during her time performing field research among the Yao people in the province of Guizhou in 1941 or 1942.\"",
       "D. \"Yao Drum is notable for its intense physicality, with Dai performing sharp jumps, swift turns, and dramatic sweeps of her legs through the air as she moves in circles on the stage.\""
@@ -534,7 +542,7 @@ const questionBank_II = [
     "passage": "\"The Rock and the Sea\" is an 1893 poem by Charlotte Perkins Gilman. In the poem, a rock is portrayed as intending to confront and\nrestrain the sea: ______",
     "question": "Which quotation from \"The Rock and the Sea\" most effectively illustrates the claim?",
     "options": [
-      "A. \"I am the Rock. Black midnight falls; / The terrible breakers rise like walls; / With curling lips and gleaming teeth / They plunge",
+      "A. “I am the Rock. Black midnight falls; / The terrible breakers rise like walls; / With curling lips and gleaming teeth / They plunge / and tear at my bones beneath.”",
       "B. \"I am the Sea. I hold the land / As one holds an apple in his hand, / Hold it fast with sleepless eyes, / Watching the continents sink and rise.\"",
       "C. \"I am the Rock, presumptuous Sea! / I am set to encounter thee. / Angry and loud or gentle and still, / I am set here to limit thy power, and I will!\"",
       "D. \"I am the Sea. The earth I sway; / Granite to me is potter's clay; / Under the touch of my careless waves / It rises in turrets and sinks in caves.\""
@@ -563,7 +571,7 @@ const questionBank_II = [
     "id": "26ee16ba",
     "skill": "Command of Evidence — Textual",
     "difficulty": "Easy",
-    "passage": "Hip-hop pedagogy is a form of teaching that's gaining popularity across school subjects. It involves incorporating hip-hop and rap\nmusic into lessons as well as using hip-hop elements when teaching other subject matters. For example, Quan Neloms's students\nlook for college-level vocabulary and historical events in rap songs. Researchers claim that in addition to developing students'\nsocial justice awareness, hip-hop pedagogy encourages student success by raising students' interest and engagement.",
+    "passage": "Hip-hop pedagogy is a form of teaching that's gaining popularity across school subjects. It involves incorporating hip-hop and rap\nmusic into lessons as well as using hip-hop elements when teaching other subject matters. For example, Quan Neloms's students\nlook for college-level vocabulary and historical events in rap songs. Researchers claim that in addition to developing students'\nsocial justice awareness, <u>hip-hop pedagogy encourages student success by raising students' interest and engagement.</u>",
     "question": "Which finding, if true, would most strongly support the underlined claim?",
     "options": [
       "A. Students tend to be more enthusiastic about rap music than they are about hip-hop music.",
@@ -598,7 +606,7 @@ const questionBank_II = [
     "passage": "American fashion designer Patrick Kelly was known for his love of colorful buttons. Many of his signature dresses feature bold\nassortments of buttons throughout the garment. In a paper, a fashion design student claims that Kelly's use of buttons as\ndecoration was inspired by his childhood observations of the styles and actions of the women in his family.",
     "question": "Which quotation from a work by a historian would be the most effective evidence for the student to include in support of this\nclaim?",
     "options": [
-      "A. \"Although some of the assortments of buttons appear to be mismatched pieces scattered randomly throughout Kelly's",
+      "A. “Although some of the assortments of buttons appear to be mismatched pieces scattered randomly throughout Kelly’s dresses, his most famous designs feature carefully crafted patterns of matching buttons.”",
       "B. \"Many of Kelly's contemporaries were inspired by his designs to incorporate buttons, as well as zippers and snaps, as decorative items in their work.\"",
       "C. \"Kelly's grandmother, who would repair clothing when he was a child, frequently added mismatched buttons to the clothes to draw attention away from any flaws in the garments.\"",
       "D. \"Kelly was destined to be a designer from a young age: he learned how to sew clothing from his aunt Bertha, and his love of drawing was developed by his mother.\""
@@ -614,7 +622,7 @@ const questionBank_II = [
     "passage": "In addition to her technical skill and daring feats, American stunt pilot Bessie Coleman was also known for dazzling the crowds\nthat came to watch her air shows in the 1920s with her exuberant personality. During her career, she was careful and purposeful\nabout how she crafted her public persona. An aviation researcher has claimed that Coleman intentionally defied social norms of\nthe time by how she chose to present herself to the public.",
     "question": "Which quotation from an article about Coleman would most directly support the aviation researcher's claim?",
     "options": [
-      "A. \"For her air shows, Coleman frequently used the Curtiss JN-4, or 'Jenny,' which at that time was one of the most well-known",
+      "A. “For her air shows, Coleman frequently used the Curtiss JN-4, or ‘Jenny,’ which at that time was one of the most well-known types of planes.”",
       "B. \"While Coleman was beloved by spectators for her charisma, she had a more complicated relationship with her managers and staff, who at times found her behavior too impulsive and demanding.\"",
       "C. \"Coleman once considered leaving her career as a stunt pilot to focus her efforts on giving speeches, which she felt would better support her public image.\"",
       "D. \"Although female pilots were typically expected to wear traditional but impractical attire that included dresses or skirts, photographs of Coleman show her wearing pants and leather jackets.\""
@@ -625,7 +633,8 @@ const questionBank_II = [
   },
   {
     "id": "89f71526",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_89f71526.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Deformation rate Deformation Rate of Five Volcanoes\n (centimeters per month) 3.5\n 3.0\n 2.5\n 2.0\n 1.5\n 1.0\n 0.5\n\n 0\n Alcedo MauFleernandina PacSaiyerara Negra\n\n volcano\n\nWhen magma moves underneath a volcano, it causes the surface of the volcano to change. This is known as deformation.\nResearchers recently calculated the amount of deformation occurring each month for five volcanoes in Latin America. Although\nSierra Negra experienced a lot of deformation, its deformation rate was still lower than that of ______",
     "question": "Which choice most effectively uses data from the graph to complete the statement?",
@@ -689,12 +698,13 @@ const questionBank_II = [
   },
   {
     "id": "145da981",
+    "image": "assets/coeq_145da981.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Newspaper Effect of Paywall Introduction on Newspaper Companies' Revenues\n\n Total revenue change ($ in thousands) Percentage change (%) Newspaper size\n\nLos Angeles Times 93,966 12.5 large\n\nThe New York Times 235,788 20 large\n\nThe Denver Post −3,765 −1 small\n\nSun Sentinel −24,899 −11.9 small\n\nChicago Tribune 94,492 19 large\n\nDigital paywalls restrict access to online content to those with a paid subscription. In an investigation of the effect of paywalls on\nnewspaper company revenues for print and digital subscriptions and advertising, Doug J. Chung and colleagues compared actual\noutcomes (with a paywall) to control estimates (without a paywall). The researchers concluded that introducing a paywall is\ngenerally more beneficial for larger newspapers, which have high circulation and tend to offer a substantial amount of unique\nonline content.",
     "question": "Which choice best describes data from the table that support Chung and colleagues' conclusion?",
     "options": [
-      "A. The Chicago Tribune and the Los Angeles Times had similar total revenue changes, but the Los Angeles Times had a smaller",
+      "A. The Chicago Tribune and the Los Angeles Times had similar total revenue changes, but the Los Angeles Times had a smaller percentage change.",
       "B. The Los Angeles Times had a 12.5% revenue change, while the Chicago Tribune had a 19% revenue change.",
       "C. The New York Times had a 20% revenue change, while the Denver Post had a −1% revenue change.",
       "D. The Denver Post had only a −1% revenue change, which was the smallest percentage change of the selected companies."
@@ -705,7 +715,8 @@ const questionBank_II = [
   },
   {
     "id": "ede3f942",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_ede3f942.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Total Areas of Five Tribal Nations in California\n\n Tribal nation Location Area (square miles)\n\nHoopa Valley Tribe Northern California 141.68\n\nLa Jolla Band of Luiseño Indians Southern California 13.50\n\nPauma Band of Luiseño Mission Indians Southern California 9.36\n\nAgua Caliente Band of Cahuilla Indians Northern California 53.68\n\nLos Coyotes Band of Cahuilla and Cupeño Indians Southern California 39.21\n\nIn what is now the state of California, there are over 100 tribal nations. One of the largest, the Hoopa Valley Tribe, covers 141.68\nsquare miles in the northern part of the state. However, most tribal nations in California are less than 50 square miles in total area.\nFor example, the total area of the Los Coyotes Band of Cahuilla and Cupeño Indians in Southern California is ______",
     "question": "Which choice most effectively uses data from the table to support the statement?",
@@ -737,6 +748,7 @@ const questionBank_II = [
   },
   {
     "id": "46e45728",
+    "image": "assets/coeq_46e45728.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Daily Distance Traveled by Adult Mountain Lions in Three Seasons\n\nSeason Kilometers per day traveled by adult females Kilometers per day traveled by adult males\n\ncold-dry 9.28 15.81\n\nmonsoon 12.64 18.93\n\nhot-dry 12.48 18.87\n\nWildlife researcher Dana L. Karelus and her colleagues tracked the movements of female and male adult mountain lions over three\nseasons: the cold-dry season, the hot-dry season, and the monsoon season. They found that the least amount of travel per day\noccurred in ______",
@@ -822,7 +834,7 @@ const questionBank_II = [
     "passage": "Scrapbooks of saved fabric pieces were commonly kept by women in the nineteenth-century United States, but few are as\nmeticulously detailed as Hannah Ditzler Alspaugh's work. Alongside each piece of fabric, Alspaugh recorded intimate memories,\nsuch as dressmaking with her sister. Additionally, she listed the prices and how she used the fabric. Historians note that by\nrepresenting fifty years of changing textures, patterns, and dress styles, the scrapbook is a record of nineteenth-century textiles\nand dressmaking as well as Alspaugh's life.",
     "question": "Which choice best states the main idea of the text?",
     "options": [
-      "A. Alspaugh inspired other women to save pieces of fabric in scrapbooks and provide historical records of nineteenth-century",
+      "A. Alspaugh inspired other women to save pieces of fabric in scrapbooks and provide historical records of nineteenth-century fashions in the United States.",
       "B. Historians rely on fabric scrapbooks to understand how fashions changed throughout the nineteenth-century United States.",
       "C. Fabric scrapbooks were a popular hobby for many women in the nineteenth-century United States.",
       "D. Alspaugh's scrapbook provides a detailed account of her life and historical record of fashion trends in the nineteenth-century United States."
@@ -881,7 +893,8 @@ const questionBank_II = [
   },
   {
     "id": "0014477f",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_0014477f.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Total Areas of Five Pueblo Nations in New Mexico\n\n Tribal nation Area (square miles)\n\nPueblo de San Ildefonso 47.3\n\nSanta Clara Pueblo 77.1\n\nTaos Pueblo 156.2\n\nNambé Pueblo 32.4\n\nPueblo of Acoma 595.7\n\nThere are nineteen Pueblo tribal nations in New Mexico. A student in a geography class is a citizen of Taos Pueblo in the northern\npart of the state. The student wants to compare the total area covered by Taos Pueblo with the total areas of various other Pueblo\nnations in the state. Looking at the table, the student finds that the total area of Taos Pueblo is 156.2 square miles, while the total\narea of Nambé Pueblo is ______",
     "question": "Which choice most effectively uses data from the table to complete the comparison?",
@@ -897,6 +910,7 @@ const questionBank_II = [
   },
   {
     "id": "5ff1ba73",
+    "image": "assets/coeq_5ff1ba73.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Guilds in French Cities in the Late Eighteenth Century\n\nCity Date Inhabitants Number of guilds Inhabitants per guild\n\nParis 1766 600,000 133 4,511\n\nBordeaux 1762 80,000 49 1,633\n\nRouen 1775 74,000 112 661\n\nLyon 1789 143,000 72 1,986\n\nGuilds—local associations of artisans and merchants in the same industry—were widespread in France from the medieval period\nuntil the late eighteenth century. But guilds were much more numerous relative to the population in some cities than in others: for\nexample, ______",
@@ -913,6 +927,7 @@ const questionBank_II = [
   },
   {
     "id": "94c726fb",
+    "image": "assets/coeq_94c726fb.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Millions of Metric Tons of\nCopper Mined in 1995 and\n\n 2020\n\nCountry 1995 2020\n\nCanada 0.73 0.59\n\nIndonesia 0.44 0.51\n\nKazakhstan 0.26 0.55\n\nChile 2.49 5.73\n\nWhile doing research for a paper about copper mining, a student finds a table with information about four different countries. The\nstudent notes that the country that mined 0.55 million metric tons of copper in 2020 had mined ______",
@@ -934,7 +949,7 @@ const questionBank_II = [
     "passage": "Some residents in a neighborhood in Atlanta recently founded a community garden inside a local park. The residents agreed to\nvolunteer to take care of the garden together. Students at a local high school surveyed some of the volunteers as part of a project\nto understand the impact of the new garden. The students concluded that the new garden benefited the community overall by\nfostering connections and relationships between the volunteers and other residents of the neighborhood who weren't volunteering\nat the garden.",
     "question": "Which quotation from a survey respondent would best illustrate the students' conclusion?",
     "options": [
-      "A. \"Our first challenge was deciding what plants would be most suitable to the climate and soil here in Atlanta. We needed plants",
+      "A. “Our first challenge was deciding what plants would be most suitable to the climate and soil here in Atlanta. We needed plants that could survive the hot and humid summers.”",
       "B. \"We're lucky to have a few expert gardeners living in the neighborhood. Some volunteers and I have gone to them a few times with questions, and they've been eager to help us and to learn more about the project.\"",
       "C. \"I love getting the opportunity to be outside and around nature, especially on days when the weather is nice.\"",
       "D. \"My favorite thing about the garden is the feeling of pride I get when I walk by each day. As I see the plants growing, I feel good knowing I had a small part in creating this beautiful space in the neighborhood.\""
@@ -961,7 +976,8 @@ const questionBank_II = [
   },
   {
     "id": "faaf484f",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_faaf484f.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Easy",
     "passage": "Percent of Residents of City Areas in Favor of Adding More Bike Paths\n\nCity Area Percent of area's residents in favor of adding more bike paths\n\nNorth East 12%\n\nNorth Central 26%\n\nNorth West 46%\n\nSouth West 88%\n\nSouth Central 33%\n\nA city's Parks and Recreation department is interested in providing residents with more opportunities for bicycling in their\nneighborhoods. They're considering adding more bike paths and conducted a survey to understand where demand for more bike\npaths is highest. The survey indicated the highest level of demand, with 88 percent of the residents interested in adding more bike\npaths, is in the city's ______",
     "question": "Which choice most effectively uses data from the table to complete the statement?",
@@ -983,8 +999,8 @@ const questionBank_II = [
     "question": "Which quotation from \"Ghosts of the Old Year\" most effectively illustrates the claim?",
     "options": [
       "A. \"What does this brazen tongue declare, / That falling on the midnight air / Brings to my heart a sense of care / Akin to fright?\"",
-      "B. \"The snow has ceased its fluttering flight, / The wind sunk to a whisper light, / An ominous stillness fills the night, / A pause—a",
-      "C. \"It tells of many a squandered day, / Of slighted gems and treasured clay, / Of precious stores not laid away, / Of fields",
+      "B. “The snow has ceased its fluttering flight, / The wind sunk to a whisper light, / An ominous stillness fills the night, / A pause—a / hush.”",
+      "C. “It tells of many a squandered day, / Of slighted gems and treasured clay, / Of precious stores not laid away, / Of fields / unreaped.”",
       "D. \"And so the years go swiftly by, / Each, coming, brings ambitions high, / And each, departing, leaves a sigh / Linked to the past.\""
     ],
     "answer": "D",
@@ -1014,7 +1030,7 @@ const questionBank_II = [
     "passage": "Over 600 languages are spoken in New York City in addition to English—one can find Amharic spoken in the neighborhood of\nNorwood, or Ilocano in Woodside. Most speakers of Chinese languages reside in the neighborhood of Flushing (part of New York\nCity's borough of Queens) and in Chinatown, in the borough of Manhattan. New immigrants from north China, where Mandarin is\nthe primary first language, tend to settle in Queens, while new immigrants from south China, where many people speak Cantonese\nor Fuzhounese as a first language, tend to settle in Manhattan. It can therefore be inferred that ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. languages tend to change more rapidly in areas where many languages are spoken than in areas where few languages are",
+      "A. languages tend to change more rapidly in areas where many languages are spoken than in areas where few languages are spoken.",
       "B. languages spoken by immigrant peoples can differ significantly in vocabulary and pronunciation from those same languages in their country of origin.",
       "C. there is a positive correlation between the physical size of a country and the number of languages spoken in that country.",
       "D. correlations in a country between languages and regions where they are spoken can replicate themselves in a new country to which the original country's citizens emigrate."
@@ -1043,7 +1059,7 @@ const questionBank_II = [
     "id": "73d457b6",
     "skill": "Command of Evidence — Textual",
     "difficulty": "Medium",
-    "passage": "In the 1970s, a roughly 60,000-year-old piece of hyena bone marked with nine notches was discovered at a site in western France\nonce inhabited by Neanderthals. Although many believe that only modern humans developed systems for notating numbers, one\narchaeologist asserts that this artifact may be a sign that Neanderthals also recorded numerical information. The notches on the\nbone are unevenly spaced but approximately parallel, and microscopic analysis reveals that they were made with a single stone\ntool; according to the archaeologist, this suggests that the notches were all made at one time by one individual as a means of\ncounting something.",
+    "passage": "In the 1970s, a roughly 60,000-year-old piece of hyena bone marked with nine notches was discovered at a site in western France\nonce inhabited by Neanderthals. Although many believe that only modern humans developed systems for notating numbers, one\narchaeologist asserts that this artifact may be a sign that Neanderthals also recorded numerical information. The notches on the\nbone are unevenly spaced but approximately parallel, and microscopic analysis reveals that they were made with a single stone\ntool; according to the archaeologist, <u>this suggests that the notches were all made at one time by one individual as a means of\ncounting something.</u>",
     "question": "Which finding, if true, would most directly weaken the underlined claim?",
     "options": [
       "A. Parallel lines are a common feature in modern humans' early systems for recording numerical information.",
@@ -1169,7 +1185,8 @@ const questionBank_II = [
   },
   {
     "id": "1db1a9a6",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_1db1a9a6.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Medium",
     "passage": "Cantaloupe Yield\n\nYield (pounds per acre) 45\n\n 40\n\n 35\n\n 30\n\n 25\n\n 20\n\n 15\n\n 10\n\n 5\n\n 0 2017 2018 2019\n\n Year\n\n control nitrogen fertilizer\n\nTo test the effects of a nitrogen fertilizer on cantaloupe production, researchers grew cantaloupe plants and harvested their fruit\nover three years. In each year, half the plants were grown using a nitrogen fertilizer, and the other half were grown using a control\nfertilizer that contained no nitrogen. The researchers concluded that the nitrogen fertilizer increases cantaloupe yield.",
     "question": "Which choice best describes data in the graph that support the researchers' conclusion?",
@@ -1185,12 +1202,13 @@ const questionBank_II = [
   },
   {
     "id": "dd349efc",
+    "image": "assets/coeq_dd349efc.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Medium",
     "passage": "Participants' Evaluation of the Likelihood That Robots Can Work Effectively in Different Occupations\n\nOccupation Somewhat or very unlikely (%) Neutral (%) Somewhat or very likely (%)\n\ntelevision news anchor 24 9 67\n\nteacher 37 16 47\n\nfirefighter 62 9 30\n\nsurgeon 74 9 16\n\ntour guide 10 8 82\n\nRows in table may not add up to 100 due to rounding.\nGeorgia Tech roboticists De'Aira Bryant and Ayanna Howard, along with ethicist Jason Borenstein, were interested in people's\nperceptions of robots' competence. They recruited participants and asked them how likely they think it is that a robot could do the\nwork required in various occupations. Participants' evaluations varied widely depending on which occupation was being\nconsidered; for example, ______",
     "question": "Which choice most effectively uses data from the table to complete the example?",
     "options": [
-      "A. 47% of participants believe that it is somewhat or very likely that a robot could work effectively as a teacher, but 37% of",
+      "A. 47% of participants believe that it is somewhat or very likely that a robot could work effectively as a teacher, but 37% of respondents believe that it is somewhat or very unlikely that a robot could do so.",
       "B. 9% of participants were neutral about whether a robot could work effectively as a television news anchor, which is the same percent of participants who were neutral when asked about a robot working as a surgeon.",
       "C. 82% of participants believe that it is somewhat or very likely that a robot could work effectively as a tour guide, but only 16% believe that it is somewhat or very likely that a robot could work as a surgeon.",
       "D. 62% of participants believe that it is somewhat or very unlikely that a robot could work effectively as a firefighter."
@@ -1222,7 +1240,7 @@ const questionBank_II = [
     "passage": "Pulitzer Prize–winning writer Héctor Tobar has built a multifaceted career as both a journalist and an author of short stories and\nnovels. In an essay about Tobar's work, a student claims that Tobar blends his areas of expertise by applying journalism\ntechniques to his creation of works of fiction.",
     "question": "Which quotation from a literary critic best supports the student's claim?",
     "options": [
-      "A. \"For one novel, an imagined account of a real person's global travels, Tobar approached his subject like a reporter, interviewing",
+      "A. “For one novel, an imagined account of a real person’s global travels, Tobar approached his subject like a reporter, interviewing people the man had met along the way and researching the man’s own writings.”",
       "B. \"Tobar got his start as a volunteer for El Tecolote, a community newspaper in San Francisco, and wrote for newspapers for years before earning a degree in creative writing and starting to publish works of fiction.\"",
       "C. \"Many of Tobar's notable nonfiction articles are marked by the writer's use of techniques usually associated with fiction, such as complex narrative structures and the incorporation of symbolism.\"",
       "D. \"The protagonist of Tobar's third novel is a man who wants to be a novelist and keeps notes about interesting people he encounters so he can use them when developing characters for his stories.\""
@@ -1286,7 +1304,7 @@ const questionBank_II = [
     "passage": "Many intellectual histories of the Black Power movement of the 1960s and 1970s rely heavily on essays and other explicitly\nideological works as primary sources, a tendency that can overrepresent the perspectives of a small number of thinkers, most of\nwhom were male. Historian Ashley D. Farmer has shown that expanding the array of primary sources to encompass more types of\nprint material—including political cartoons, advertisements, and artwork—leads to a much better understanding of the movement\nand the crucial and diverse roles that Black women played in shaping it.",
     "question": "Which choice best describes the main idea of the text?",
     "options": [
-      "A. Farmer's methods and research have enriched the historical understanding of the Black Power movement and Black women's",
+      "A. Farmer’s methods and research have enriched the historical understanding of the Black Power movement and Black women’s contributions to it.",
       "B. Before Farmer's research, historians had largely ignored the intellectual dimensions of the Black Power movement.",
       "C. Other historians of the Black Power movement have criticized Farmer's use of unconventional primary sources.",
       "D. The figures in the Black Power movement whom historians tend to cite would have agreed with Farmer's conclusions about women's roles in the movement."
@@ -1318,7 +1336,7 @@ const questionBank_II = [
     "passage": "\"When Dawn Comes to the City\" is a 1922 poem by Claude McKay, who immigrated to the United States from the island nation of\nJamaica as an adult. The poem conveys McKay's contrasting feelings about New York City—his adopted home in the US—and his\nhome country: ______",
     "question": "Which quotation from \"When Dawn Comes to the City\" most effectively illustrates the claim?",
     "options": [
-      "A. \"A lonely newsboy hurries by, / Humming a recent ditty; / Red streaks strike through the gray of the sky, / The dawn comes to",
+      "A. “A lonely newsboy hurries by, / Humming a recent ditty; / Red streaks strike through the gray of the sky, / The dawn comes to / the city [New York City].”",
       "B. \"Dark figures start for work; / I watch them sadly shuffle on, / 'Tis dawn, dawn in New York. / But I would be on the island of the sea, / In the heart of the island of the sea.\"",
       "C. \"And the shaggy Nannie goat is calling, calling, calling / From her little trampled corner of the long wide lea / That stretches to the waters of the hill-stream falling / Sheer upon the flat rocks joyously!\"",
       "D. \"The tired cars go grumbling by, / The moaning, groaning cars, / And the old milk carts go rumbling by / Under the same dull stars.\""
@@ -1334,7 +1352,7 @@ const questionBank_II = [
     "passage": "Scholars are increasingly exploring the communication and preservation of ecological knowledge through Indigenous songs (e.g.,\nSakha songs about local ecosystems and those of the Kaluli people about rainforest sounds). In one study, ethnobiologist Dana\nLepofsky et al. received insight from Kwaxsistalla Wathl'thla, a song keeper for the Kwakwaka'wakw people in Canada, into songs\nreferencing the people's use of terraced gardens in intertidal zones along the Pacific Northwest coast for the cultivation of clams\nfor consumption. Archaeological evidence of significant increases in clam size and abundance in that area concurrent with the\ndocumented past implementation of the method described in the songs supports the conclusion that ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. the practice used by ancestors of modern Kwakwaka'wakw people not only effectively maintained a food source but also",
+      "A. the practice used by ancestors of modern Kwakwaka’wakw people not only effectively maintained a food source but also promoted its robustness.",
       "B. non-Indigenous people around the Pacific Northwest coast adopted the practice developed by the Kwakwaka'wakw people after observing its efficacy.",
       "C. there is greater corroboration in the archaeological record of ecological practices described in Kwakwaka'wakw songs than of those described in Sakha and Kaluli songs.",
       "D. although contemporary Kwakwaka'wakw people have a deep understanding of and appreciation for the fishing and farming practices used by their ancestors, they no longer implement those methods."
@@ -1350,7 +1368,7 @@ const questionBank_II = [
     "passage": "\"On Virtue\" is a 1766 poem by Phillis Wheatley. Wheatley addresses the poem directly to the quality of virtue, imploring it to assist\nher in reaching a future goal: ______",
     "question": "Which quotation from \"On Virtue\" most effectively illustrates the claim?",
     "options": [
-      "A. \"Attend me, Virtue, thro' my youthful years! / O leave me not to the false joys of time! / But guide my steps to endless life and",
+      "A. “Attend me, Virtue, thro’ my youthful years! / O leave me not to the false joys of time! / But guide my steps to endless life and / bliss.”",
       "B. \"I cease to wonder, and no more attempt / Thine height t'explore, or fathom thy profound.\"",
       "C. \"O thou bright jewel in my aim I strive / To comprehend thee. Thine own words declare / Wisdom is higher than a fool can reach.\"",
       "D. \"But, O my soul, sink not into despair, / Virtue is near thee, and with gentle hand / Would now embrace thee, hovers o'er thine head.\""
@@ -1409,6 +1427,7 @@ const questionBank_II = [
   },
   {
     "id": "e1546fd6",
+    "image": "assets/coeq_e1546fd6.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Medium",
     "passage": "Average Nitrate and Phosphate Concentrations in Seawater after Volcanic Eruption\n\n Seawater in lava- Seawater in lava- Seawater outside of Seawater outside of\n affected area, 5–45 affected area, 75–\n 125 meters below lava-affected area, 5– lava-affected area,\n meters below\n surface surface 45 meters below 75–125 meters below\n\nNutrient surface surface\n\nNitrate\n\n(micromoles per 3.1 0.4 ≤0.03 ≤0.01\n\nliter)\n\nPhosphate\n\n(micromoles per 0.17 0.09 0.14 0.06\n\nliter)\n\nAfter a volcanic eruption spilled lava into North Pacific Ocean waters, a dramatic increase of diatoms (a kind of phytoplankton)\nnear the surface occurred. Scientists assumed the diatoms were thriving on nutrients such as phosphate from the lava, but\nanalysis showed these nutrients weren't present near the surface in forms diatoms can consume. However, there was an\nabundance of usable nitrate, a nutrient usually found in much deeper water and almost never found in lava. Microbial\noceanographer Sonya Dyhrman and colleagues believe that as the lava plunged nearly 300 meters below the surface it dislodged\npockets of this nutrient, releasing it to float upward, given that ______",
@@ -1446,7 +1465,7 @@ const questionBank_II = [
     "passage": "\"Often Rebuked, Yet Always Back Returning\" is an 1846 poem by Emily Brontë. The poem conveys the speaker's determination to\nexperience the countryside around her: ______",
     "question": "Which quotation from the poem most effectively illustrates the claim?",
     "options": [
-      "A. \"Often rebuked, yet always back returning / To those first feelings that were born with me, / And leaving busy chase of wealth",
+      "A. “Often rebuked, yet always back returning / To those first feelings that were born with me, / And leaving busy chase of wealth / and learning / For idle dreams of things which cannot be.”",
       "B. \"I'll walk, but not in old heroic traces, / And not in paths of high morality, / And not among the half-distinguished faces, / The clouded forms of long-past history.\"",
       "C. \"I'll walk where my own nature would be leading: / It vexes me to choose another guide: / Where the grey flocks in ferny glens are feeding; / Where the wild wind blows on the mountain side.\"",
       "D. \"To-day, I will seek not the shadowy region; / Its unsustaining vastness waxes drear; / And visions rising, legion after legion, / Bring the unreal world too strangely near.\""
@@ -1496,7 +1515,7 @@ const questionBank_II = [
     "options": [
       "A. \"He carried himself always as if he were passing under his own triumphal arch.\"",
       "B. \"The grey Prince Albert was scrupulously buttoned about his form, and a shiny top hat replaced the felt of the afternoon.\"",
-      "C. \"It was a beautiful day in balmy May and the sun shone pleasantly on Mr. Cornelius Johnson's very spruce Prince Albert suit of",
+      "C. “It was a beautiful day in balmy May and the sun shone pleasantly on Mr. Cornelius Johnson’s very spruce Prince Albert suit of grey as he alighted from the train in Washington.”",
       "D. \"Mr. Cornelius Johnson always spoke in a large and important tone.\""
     ],
     "answer": "A",
@@ -1505,6 +1524,7 @@ const questionBank_II = [
   },
   {
     "id": "f8244f7c",
+    "image": "assets/coeq_f8244f7c.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Medium",
     "passage": "North American Thrasher Mean Bill Size and Habitat Temperature Range\n\nSpecies Mean bill surface Mean maximum temperature of Mean minimum temperature of\n area (cm2) warmest month (°C) coldest month (°C)\n\nBrown 30.40 −4.29\n 1.86\n\nthrasher\n\nBendire's 1.98 36.57 0.24\n\nthrasher\n\nLong-billed 2.24 35.27 8.82\n\nthrasher\n\nCozumel 33.27 18.21\n 2.28\n\nthrasher\n\nOcellated 3.26 27.56 5.45\n\nthrasher\n\nIt has been hypothesized that since birds can dissipate excess heat through their bills, bill size should increase with habitat\ntemperature. To evaluate this hypothesis for a 2021 study, Charlotte Probst and colleagues gathered data on mean bill surface\narea of species of North American thrashers (genus: Toxostoma) as well as on climate conditions of the birds' native habitats.\nBased on their data, Probst and colleagues concluded that the hypothesis was not fully supported.",
@@ -1526,7 +1546,7 @@ const questionBank_II = [
     "passage": "Sense and Sensibility is an 1811 novel by Jane Austen. In the novel, Austen describes Marianne Dashwood's ability to persuade\nothers of the rightness of her artistic judgments, as is evident when Marianne visits with John Willoughby, a potential suitor: ______",
     "question": "Which quotation from Sense and Sensibility most effectively illustrates the claim?",
     "options": [
-      "A. \"Above all, when she heard him declare, that of music and dancing he was passionately fond, she gave him such a look of",
+      "A. “Above all, when she heard him declare, that of music and dancing he was passionately fond, she gave him such a look of approbation as secured the largest share of his discourse to herself for the rest of his stay.”",
       "B. \"Their taste was strikingly alike. The same books, the same passages were idolized by each—or if any difference appeared, any objection arose, it lasted no longer than till the force of her arguments and the brightness of her eyes could be displayed.\"",
       "C. \"It was only necessary to mention any favourite amusement to engage her to talk. She could not be silent when such points were introduced, and she had neither shyness nor reserve in their discussion.\"",
       "D. \"They speedily discovered that their enjoyment of dancing and music was mutual, and that it arose from a general conformity of judgment in all that related to either. Encouraged by this to a further examination of his opinions, she proceeded to question him on the subject of books.\""
@@ -1542,7 +1562,7 @@ const questionBank_II = [
     "passage": "Songbirds learn to respond to and imitate their species' songs from an early age. With each generation, small differences are\nintroduced that result in distinct variations—called dialects—among geographically isolated populations of the same species. A\nresearch study examined whether twelve-day-old Ficedula hypoleuca (pied flycatcher) nestlings prefer local dialects over the\nunfamiliar dialects of nonlocal F. hypoleuca populations: the more begging calls the nestlings made in response to a song, the\nstronger their preference. The researchers found that nestlings produced more begging calls in response to their own dialect than\nto nonlocal dialects. Since song preference plays a role in songbird mate selection, the finding suggests that ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. F. hypoleuca nestlings' preference for their own dialect likely disappears as they mature to promote socialization between",
+      "A. F. hypoleuca nestlings’ preference for their own dialect likely disappears as they mature to promote socialization between different F. hypoleuca populations.",
       "B. F. hypoleuca nestlings who show an early preference for their own dialect are likely to receive more food from their caretakers than nestlings who show no preferences among any F. hypoleuca dialects.",
       "C. F. hypoleuca nestlings' preference for their own dialect likely drives them when they mature to reproduce with other F. hypoleuca from local rather than nonlocal populations.",
       "D. F. hypoleuca nestlings show a preference for both local F. hypoleuca dialects and the songs of other local songbirds over the songs of nonlocal birds of any species."
@@ -1558,9 +1578,9 @@ const questionBank_II = [
     "passage": "The Land of Enchantment is a 1906 travel book by Lilian Whiting. In the book, which describes the experience of traveling through\nthe southwestern United States by train, Whiting reflects on the escape from everyday life that such a journey provides: ______",
     "question": "Which quotation from The Land of Enchantment most effectively illustrates the claim?",
     "options": [
-      "A. \"The opportunities and advantages already offered and constantly increasing are greater than would at first be considered",
+      "A. “The opportunities and advantages already offered and constantly increasing are greater than would at first be considered possible.”",
       "B. \"The social and the picturesque charm of the long journey is singularly enhanced by the leisurely stops made for refreshment.\"",
-      "C. \"The real journey begins, of course, at Chicago, and as these trains leave in the evening the traveller fares forth in the seclusion",
+      "C. “The real journey begins, of course, at Chicago, and as these trains leave in the evening the traveller fares forth in the seclusion of his berth.”",
       "D. \"One experiences a certain sense of detachment from ordinary day and daylight duties that is exhilarating.\""
     ],
     "answer": "D",
@@ -1585,7 +1605,8 @@ const questionBank_II = [
   },
   {
     "id": "7edfb2c5",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_7edfb2c5.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Medium",
     "passage": "Temperature (°C) Estimated Temperatures to which\n Evron Quarry Artifacts Were Exposed\n\n 700\n 600\n 500\n 400\n 300\n 200\n 100\n\n 0\n L5_239 K5_106 K3_18 K3_9\n\n artifact\n\nFlint artifacts dating to 800,000 to 1,000,000 years ago have been recovered from the Evron Quarry in Israel. Likely created by the\nhominin Homo erectus, the artifacts have no visual features suggesting that they were exposed to fire, leading some scholars to\nconclude that these hominins had not acquired control of fire. But Zane Stepka and colleagues recently used a new method to\ndetermine whether these artifacts had been exposed to temperatures above 400°C (the typical temperature campfires reach) and\nconcluded that the hominins who inhabited the site may have had control of fire.",
     "question": "Which choice best describes data in the graph that support the team's conclusion?",
@@ -1606,7 +1627,7 @@ const questionBank_II = [
     "passage": "Plants like potatoes, tomatoes, and soybeans are susceptible to bacterial wilt disease caused by the bacteria Ralstonia\nsolanacearum. A multinational team of scientists led by Zhong Wei studied whether other microbes in the soil might influence the\ndegree to which plants are affected by the disease. The team sampled soil surrounding individual tomato plants over time and\ncompared the results of plants that became diseased with those that remained healthy. They concluded that the presence of\ncertain microbes in the soil might explain the difference between healthy and diseased plants.",
     "question": "Which finding, if true, would most directly support the team's conclusion?",
     "options": [
-      "A. The soil surrounding healthy plants contained significantly higher concentrations of microbes known to inhibit Ralstonia",
+      "A. The soil surrounding healthy plants contained significantly higher concentrations of microbes known to inhibit Ralstonia solanacearum than the soil surrounding diseased plants did.",
       "B. The soil surrounding the plants contained high concentrations of Ralstonia solanacearum regardless of whether the plants were affected by wilt disease.",
       "C. The soil surrounding healthy plants tended to have significantly higher moisture levels than the soil surrounding diseased plants did.",
       "D. By the end of the experiment, over half the plants had been affected by wilt disease regardless of differences in the types and concentrations of microbes in the surrounding soil."
@@ -1718,7 +1739,7 @@ const questionBank_II = [
     "passage": "Biologists have predicted that birds' feather structures vary with habitat temperature, but this hadn't been tested in mountain\nenvironments. Ornithologist Sahas Barve studied feathers from 249 songbird species inhabiting different elevations—and thus\nexperiencing different temperatures—in the Himalaya Mountains. He found that feathers of high-elevation species not only have a\ngreater proportion of warming downy sections to flat and smooth sections than do feathers of low-elevation species, but high-\nelevation species' feathers also tend to be longer, providing a thicker layer of insulation.",
     "question": "Which choice best states the main idea of the text?",
     "options": [
-      "A. Barve's investigation shows that some species of Himalayan songbirds have evolved feathers that better regulate body",
+      "A. Barve’s investigation shows that some species of Himalayan songbirds have evolved feathers that better regulate body temperature than do the feathers of other species, contradicting previous predictions.",
       "B. Barve found an association between habitat temperature and feather structure among Himalayan songbirds, lending new support to a general prediction.",
       "C. Barve discovered that songbirds have adapted to their environment by growing feathers without flat and smooth sections, complicating an earlier hypothesis.",
       "D. The results of Barve's study suggest that the ability of birds to withstand cold temperatures is determined more strongly by feather length than feather structure, challenging an established belief."
@@ -1734,7 +1755,7 @@ const questionBank_II = [
     "passage": "Although many transposons, DNA sequences that move within an organism's genome through shuffling or duplication, have\nbecome corrupted and inactive over time, those from the long interspersed nuclear elements (LINE) family appear to remain active\nin the genomes of some species. In humans, they are functionally important within the hippocampus, a brain structure that\nsupports complex cognitive processes. When the results of molecular analysis of two species of octopus—an animal known for its\nintelligence—were announced in 2022, the confirmation of a LINE transposon in Octopus vulgaris and Octopus bimaculoides\ngenomes prompted researchers to hypothesize that that transposon family is tied to a species' capacity for advanced cognition.",
     "question": "Which finding, if true, would most directly support the researchers' hypothesis?",
     "options": [
-      "A. The LINE transposon in O. vulgaris and O. bimaculoides genomes is active in an octopus brain structure that functions",
+      "A. The LINE transposon in O. vulgaris and O. bimaculoides genomes is active in an octopus brain structure that functions similarly to the human hippocampus.",
       "B. The human genome contains multiple transposons from the LINE family that are all primarily active in the hippocampus.",
       "C. A consistent number of copies of LINE transposons is present across the genomes of most octopus species, with few known corruptions.",
       "D. O. vulgaris and O. bimaculoides have smaller brains than humans do relative to body size, but their genomes contain sequences from a wider variety of transposon families."
@@ -1750,7 +1771,7 @@ const questionBank_II = [
     "passage": "In her 2021 article \"Throwaway History: Towards a Historiography of Ephemera,\" scholar Anne Garner discusses John Johnson\n(1882–1956), a devoted collector of items intended to be discarded, including bus tickets and campaign pamphlets. Johnson\nrecognized that scholarly institutions considered his expansive collection of ephemera to be worthless—indeed, it wasn't until\n1968, after Johnson's death, that Oxford University's Bodleian Library acquired the collection, having grasped the items' potential\nvalue to historians and other researchers. Hence, the example of Johnson serves to ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. demonstrate the difficulties faced by contemporary historians in conducting research at the Bodleian Library without access to",
+      "A. demonstrate the difficulties faced by contemporary historians in conducting research at the Bodleian Library without access to ephemera.",
       "B. represent the challenge of incorporating examples of ephemera into the collections of libraries and other scholarly institutions.",
       "C. lend support to arguments by historians and other researchers who continue to assert that ephemera holds no value for scholars.",
       "D. illustrate both the relatively low scholarly regard in which ephemera was once held and the later recognition of ephemera's possible utility."
@@ -1782,7 +1803,7 @@ const questionBank_II = [
     "passage": "Marta Coll and colleagues' 2010 Mediterranean Sea biodiversity census reported approximately 17,000 species, nearly double the\nnumber reported in Carlo Bianchi and Carla Morri's 2000 census—a difference only partly attributable to the description of new\ninvertebrate species in the interim. Another factor is that the morphological variability of microorganisms is poorly understood\ncompared to that of vertebrates, invertebrates, plants, and algae, creating uncertainty about how to evaluate microorganisms as\nspecies. Researchers' decisions on such matters therefore can be highly consequential. Indeed, the two censuses reported similar\ncounts of vertebrate, plant, and algal species, suggesting that ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. Coll and colleagues reported a much higher number of species than Bianchi and Morri did largely due to the inclusion of",
+      "A. Coll and colleagues reported a much higher number of species than Bianchi and Morri did largely due to the inclusion of invertebrate species that had not been described at the time of Bianchi and Morri’s census.",
       "B. some differences observed in microorganisms may have been treated as variations within species by Bianchi and Morri but treated as indicative of distinct species by Coll and colleagues.",
       "C. Bianchi and Morri may have been less sensitive to the degree of morphological variation displayed within a typical species of microorganism than Coll and colleagues were.",
       "D. the absence of clarity regarding how to differentiate among species of microorganisms may have resulted in Coll and colleagues underestimating the number of microorganism species."
@@ -1798,7 +1819,7 @@ const questionBank_II = [
     "passage": "One recognized social norm of gift giving is that the time spent obtaining a gift will be viewed as a reflection of the gift's\nthoughtfulness. Marketing experts Farnoush Reshadi, Julian Givi, and Gopal Das addressed this view in their studies of norms\nspecifically surrounding the giving of gift cards, noting that while recipients tend to view digital gift cards (which can be purchased\nonline from anywhere and often can be redeemed online as well) as superior to physical gift cards (which sometimes must be\npurchased in person and may only be redeemable in person) in terms of usage, 94.8 percent of participants surveyed indicated\nthat it is more socially acceptable to give a physical gift card to a recipient. This finding suggests that ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. gift givers likely overestimate the amount of effort required to use digital gift cards and thus mistakenly assume gift recipients",
+      "A. gift givers likely overestimate the amount of effort required to use digital gift cards and thus mistakenly assume gift recipients will view them as less desirable than physical gift cards.",
       "B. physical gift cards are likely preferred by gift recipients because the tangible nature of those cards offers a greater psychological sense of ownership than digital gift cards do.",
       "C. physical gift cards are likely less desirable to gift recipients than digital gift cards are because of the perception that physical gift cards require unnecessary effort to obtain.",
       "D. gift givers likely perceive digital gift cards as requiring relatively low effort to obtain and thus wrongly assume gift recipients will appreciate them less than they do physical gift cards."
@@ -1814,7 +1835,7 @@ const questionBank_II = [
     "passage": "The most recent iteration of the immersive theater experience Sleep No More, which premiered in New York City in 2011,\ntransforms its performance space—a five-story warehouse—into a 1930s-era hotel. Audience members, who wander through the\nlabyrinthine venue at their own pace and follow the actors as they play out simultaneous, interweaving narrative loops, confront\nthe impossibility of experiencing the production in its entirety. The play's refusal of narrative coherence thus hinges on the sense\nof spatial fragmentation that the venue's immense and intricate layout generates.",
     "question": "What does the text most strongly suggest about Sleep No More's use of its performance space?",
     "options": [
-      "A. The choice of a New York City venue likely enabled the play's creators to experiment with the use of theatrical space in a way",
+      "A. The choice of a New York City venue likely enabled the play’s creators to experiment with the use of theatrical space in a way that venues from earlier productions could not.",
       "B. Audience members likely find the experience of the play disappointing because they generally cannot make their way through the entire venue.",
       "C. The production's dependence on a particular performance environment would likely make it difficult to reproduce exactly in a different theatrical space.",
       "D. Audience members who navigate the space according to a recommended itinerary will likely have a better grasp of the play's narrative than audience members who depart from that itinerary."
@@ -1857,7 +1878,8 @@ const questionBank_II = [
   },
   {
     "id": "040583a5",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_040583a5.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Hard",
     "passage": "Time (days) Banana Ripening Time at Different\n Temperatures with and without\n Ethylene Treatment\n\n 12\n 11\n 10\n 9\n 8\n 7\n 6\n 5\n 4\n 3\n 2\n 1\n 0\n\n 14°C 16°C 18°C 20°C\n\n Temperature (degrees Celsius)\n\n ethylene no ethylene\n\nA student is conducting an experiment to test the effect of temperature and ethylene treatment on the ripening speed of bananas.\nThe student treated some bananas with ethylene while leaving others untreated, then allowed both types of bananas to ripen at\none of four different temperatures. Comparing the data for bananas with and without ethylene, the student concluded that ______",
     "question": "Which choice most effectively uses data from the graph to complete the student's conclusion?",
@@ -1958,7 +1980,7 @@ const questionBank_II = [
     "passage": "O Pioneers! is a 1913 novel by Willa Cather. In the novel, Cather depicts Alexandra Bergson as a person who takes comfort in\nunderstanding the world around her: ______",
     "question": "Which quotation from O Pioneers! most effectively illustrates the claim?",
     "options": [
-      "A. \"She looked fixedly up the bleak street as if she were gathering her strength to face something, as if she were trying with all her",
+      "A. “She looked fixedly up the bleak street as if she were gathering her strength to face something, as if she were trying with all her might to grasp a situation which, no matter how painful, must be met and dealt with somehow.",
       "B. \"She had never known before how much the country meant to her. The chirping of the insects down in the long grass had been like the sweetest music. She had felt as if her heart were hiding down there, somewhere, with the quail and the plover and all the little wild things that crooned or buzzed in the sun. Under the long shaggy ridges, she felt the future stirring.\"",
       "C. \"Alexandra drove off alone. The rattle of her wagon was lost in the howling of the wind, but her lantern, held firmly between her feet, made a moving point of light along the highway, going deeper and deeper into the dark country.\"",
       "D. \"Alexandra drew her shawl closer about her and stood leaning against the frame of the mill, looking at the stars which glittered so keenly through the frosty autumn air. She always loved to watch them, to think of their vastness and distance, and of their ordered march. It fortified her to reflect upon the great operations of nature, and when she thought of the law that lay behind them, she felt a sense of personal security.\""
@@ -1971,10 +1993,10 @@ const questionBank_II = [
     "id": "dd1757fd",
     "skill": "Command of Evidence — Textual",
     "difficulty": "Hard",
-    "passage": "Neural networks are computer models intended to reflect the organization of human brains and are often used in studies of brain\nfunction. According to an analysis of 11,000 such networks, Rylan Schaeffer and colleagues advise caution when drawing\nconclusions about brains from observations of neural networks. They found that when attempting to mimic grid cells (brain cells\nused in navigation), while 90% of the networks could accomplish navigation-related tasks, only about 10% of those exhibited any\nbehaviors similar to those of grid cells. But even this approximation of grid-cell activity has less to do with similarity between the\nneural networks and biological brains than it does with the rules programmed into the networks.",
+    "passage": "Neural networks are computer models intended to reflect the organization of human brains and are often used in studies of brain\nfunction. According to an analysis of 11,000 such networks, Rylan Schaeffer and colleagues advise caution when drawing\nconclusions about brains from observations of neural networks. They found that when attempting to mimic grid cells (brain cells\nused in navigation), while 90% of the networks could accomplish navigation-related tasks, only about 10% of those exhibited any\nbehaviors similar to those of grid cells. <u>But even this approximation of grid-cell activity has less to do with similarity between the\nneural networks and biological brains than it does with the rules programmed into the networks.</u>",
     "question": "Which finding, if true, would most directly support the claim in the underlined sentence?",
     "options": [
-      "A. The rules that allow for networks to exhibit behaviors like those of grid cells have no equivalent in the function of biological",
+      "A. The rules that allow for networks to exhibit behaviors like those of grid cells have no equivalent in the function of biological brains.",
       "B. The networks that do not exhibit behaviors like those of grid cells were nonetheless programmed with rules that had proven useful in earlier neural-network studies.",
       "C. Neural networks can often accomplish tasks that biological brains do, but they are typically programmed with rules to model multiple types of brain cells simultaneously.",
       "D. Once a neural network is programmed, it is trained on certain tasks to see if it can independently arrive at processes that are similar to those performed by biological brains."
@@ -2038,7 +2060,7 @@ const questionBank_II = [
     "passage": "For centuries, the widespread acknowledgment of the involvement of the cerebellum—a dense brain structure in vertebrates—in\ncoordinating motor control in humans has hindered recognition of other possible functions of the structure. Neuroscience\nresearch from the last two decades now suggests that the cerebellum regulates emotion and social behavior, and recent research\nby Ilaria Carta and colleagues has identified a pathway connecting the cerebellum to a center for motivation and reward\nprocessing known as the ventral tegmental area (VTA).",
     "question": "Which choice best states the main idea of the text?",
     "options": [
-      "A. The recent verification of a pathway between the VTA and the cerebellum confirms the cerebellum's long-suspected role in",
+      "A. The recent verification of a pathway between the VTA and the cerebellum confirms the cerebellum’s long-suspected role in motor coordination.",
       "B. Recent advances in the field of neuroscience have challenged widely accepted claims about the function of a pathway connecting the VTA and the cerebellum.",
       "C. The cerebellum has primarily been thought to regulate motor functioning, but in recent years neuroscience researchers have been uncovering additional functions.",
       "D. Technological limitations have historically hindered the study of the cerebellum, but the recent development of new technologies has led to greater insights into its functions."
@@ -2054,7 +2076,7 @@ const questionBank_II = [
     "passage": "In their 2022 paper, Christos Dimopoulos et al., having granted that the existence of antigravity—in which antimatter and matter\nrepel rather than attract each other—lacked affirmative experimental support, rightly argued that such antigravity was worth\nconsidering on theoretical grounds given that evidence against it was similarly lacking. But a 2023 report by an international team\nof researchers details the first direct ballistic observations of antihydrogen atoms under gravity inside a CERN particle accelerator.\nCorresponding most closely to predictions under gravitational attraction, these observations were thoroughly inconsistent with\nantigravity.",
     "question": "Which choice best states the main idea of the text?",
     "options": [
-      "A. Antihydrogen ballistics observations were conducted at CERN to test specific conclusions about antigravity presented in the",
+      "A. Antihydrogen ballistics observations were conducted at CERN to test specific conclusions about antigravity presented in the 2022 paper by Dimopoulos et al.",
       "B. Although theoreticians were justified in studying antigravity before the release of the 2023 report, the report's findings suggest that the rationale for theoretical consideration offered in the 2022 paper by Dimopoulos et al. is no longer applicable.",
       "C. The theoretical approach represented in the 2022 paper by Dimopoulos et al. assumed that unambiguous proof of antigravity would not be achievable, but the results in the 2023 report undermine that assumption.",
       "D. Before 2023, researchers' inordinate focus on theoretical considerations hindered the development of the experimental regimen for direct antihydrogen ballistics observations."
@@ -2086,7 +2108,7 @@ const questionBank_II = [
     "passage": "Scientists studying Mars long thought the history of its crust was relatively simple. One reason for this is that geologic and climate\ndata collected by a spacecraft showed that the crust was largely composed of basalt, likely as a result of intense volcanic activity\nthat brought about a magma ocean, which then cooled to form the planet's surface. A study led by Valerie Payré focused on\nadditional information—further analysis of data collected by the spacecraft and infrared wavelengths detected from Mars's\nsurface—that revealed the presence of surprisingly high concentrations of silica in certain regions on Mars. Since a planetary\nsurface that formed in a mostly basaltic environment would be unlikely to contain large amounts of silica, Payré concluded that\n______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. the information about silica concentrations collected by the spacecraft is likely more reliable than the silica information",
+      "A. the information about silica concentrations collected by the spacecraft is likely more reliable than the silica information gleaned from infrared wavelengths detected from Mars’s surface.",
       "B. high silica concentrations on Mars likely formed from a different process than that which formed the crusts of other planets.",
       "C. having a clearer understanding of the composition of Mars's crust and the processes by which it formed will provide more insight into how Earth's crust formed.",
       "D. Mars's crust likely formed as a result of other major geological events in addition to the cooling of a magma ocean."
@@ -2182,7 +2204,7 @@ const questionBank_II = [
     "passage": "Boldly mixing elements of poetry, fiction, drama, philosophy, and manifesto, Puerto Rican writer Giannina Braschi creates cross-\ngenre literature that explores themes such as immigration and independence. Her works have inspired responses from individuals\nacross different fields and in a wide range of formats, from musical compositions and a comic book to architecture and furniture\ndesign. In an essay, a student asserts that the production of these diverse creations by others is reflective of Braschi's own\napproach to crafting literature.",
     "question": "Which quotation from a scholarly review of Braschi's work best supports the student's claim?",
     "options": [
-      "A. \"Braschi is the focus of a 2020 collection of essays in which fifteen scholars from seven different countries delved into the",
+      "A. “Braschi is the focus of a 2020 collection of essays in which fifteen scholars from seven different countries delved into the linguistic and structural patterns of her writings.”",
       "B. \"Braschi's eagerness to push boundaries and blend genres within literature invites us to consider how other art forms might also engage with literature.\"",
       "C. \"Before settling in New York City, where she would go on to become a college professor, Braschi studied both literature and philosophy in several cities around the world.\"",
       "D. \"In addition to her creative literary works, Braschi has produced academic pieces analyzing writings by Miguel de Cervantes, Federico García Lorca, and other authors.\""
@@ -2198,7 +2220,7 @@ const questionBank_II = [
     "passage": "Barchester Towers is an 1857 novel by Anthony Trollope. In the novel, Trollope's portrayal of Dr. Proudie underscores the\ncharacter's exaggerated sense of his own abilities: ______",
     "question": "Which quotation from Barchester Towers most effectively illustrates the claim?",
     "options": [
-      "A. \"It must not…be taken as proved that Dr. Proudie was a man of great mental powers, or even of much capacity for business, for",
+      "A. “It must not…be taken as proved that Dr. Proudie was a man of great mental powers, or even of much capacity for business, for such qualities had not been required in him.”",
       "B. \"[Dr. Proudie] was comparatively young, and had, as he fondly flattered himself, been selected as possessing such gifts, natural and acquired, as must be sure to recommend him to a yet higher notice.\"",
       "C. \"[Dr. Proudie's] residence in the metropolis, rendered necessary by duties thus entrusted to him, his high connexions, and the peculiar talents and nature of the man, recommended him to persons in power.\"",
       "D. \"[Dr. Proudie] was certainly possessed of sufficient tact to answer the purpose for which he was required without making himself troublesome.\""
@@ -2214,7 +2236,7 @@ const questionBank_II = [
     "passage": "In the \"language nest\" model of education, Indigenous children learn the language of their people by using it as the medium of\ninstruction and socialization at pre-K or elementary levels. In their 2016 study of a school in an Anishinaabe community in Ontario,\nCanada, scholars Lindsay Morcom and Stephanie Roy (who are Anishinaabe themselves) found that the model not only imparted\nfluency in the Anishinaabe language but also enhanced students' pride in Anishinaabe culture overall. Given these positive effects,\nMorcom and Roy predict that the model increases the probability that as adults, former students of the school will transmit the\nlanguage to younger generations in their community.",
     "question": "Which finding, if true, would most strongly support the researchers' prediction?",
     "options": [
-      "A. Anishinaabe adults who didn't attend the school feel roughly the same degree of cultural pride as the former students of the",
+      "A. Anishinaabe adults who didn’t attend the school feel roughly the same degree of cultural pride as the former students of the school feel.",
       "B. After transferring to the school, new students experience an increase in both fluency and academic performance overall.",
       "C. As adults, former students of the school are just as likely to continue living in their community as individuals who didn't attend the school.",
       "D. As they complete secondary and higher education, former students of the school experience no loss of fluency or cultural pride."
@@ -2241,6 +2263,7 @@ const questionBank_II = [
   },
   {
     "id": "626a1308",
+    "image": "assets/coeq_626a1308.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Hard",
     "passage": "Data Sources for Neptune Temperature Analysis\n\n Instrument Observatory Data type Observation\n years\n\nTEXES (Texas Echelon Cross Echelle Gemini Observatory spectroscopy 2007, 2019\nSpectrograph)\n\nT-ReCS (Thermal-Region Camera Gemini Observatory infrared 2007, 2010\nSpectrograph) imaging\n\nLWS (Long Wavelength Spectrometer) Keck Observatory infrared 2003\n imaging\n\nVISIR (VLT Imager and Spectrometer for European Southern spectroscopy 2006\nmid-InfraRed) Observatory\n\nJulianne I. Moses and colleagues have reported that Neptune may have cooled significantly between 2003 and 2020. The team\nreached this conclusion by analyzing existing infrared imaging and spectroscopy data about the planet obtained from various\ninstruments in different years. Of the team's sources listed in the table, the earliest example of spectroscopy data included in the\nanalysis was obtained in ______",
@@ -2262,7 +2285,7 @@ const questionBank_II = [
     "passage": "Several studies of sediment (e.g., dirt, pieces of rock, etc.) in streams have shown an inverse correlation between sediment grain\nsize and downstream distance from the primary sediment source, suggesting that stream length has a sorting effect on sediment.\nIn a study of sediment sampled at more than a dozen sites in Alpine streams, however, geologists Camille Litty and Fritz\nSchlunegger found that cross-site variations in grain size were not associated with differences in downstream distance, though\nthey did not conclude that downstream distance is irrelevant to grain size. Rather, they concluded that sediment influx in these\nstreams may have been sufficiently spatially diffuse to prevent the typical sorting effect from being observed.",
     "question": "Which finding about the streams in the study, if true, would most directly support Litty and Schlunegger's conclusion?",
     "options": [
-      "A. The streams regularly experience portions of their banks collapsing into the water at multiple points upstream of the sampling",
+      "A. The streams regularly experience portions of their banks collapsing into the water at multiple points upstream of the sampling sites.",
       "B. The streams contain several types of sediment that are not typically found in streams where the sorting effect has been demonstrated.",
       "C. The streams mostly originate from the same source, but their lengths vary considerably due to the different courses they take.",
       "D. The streams are fed by multiple tributaries that carry significant volumes of sediment and that enter the streams downstream of the sampling sites."
@@ -2294,7 +2317,7 @@ const questionBank_II = [
     "passage": "In a paper about p-i-n planar perovskite solar cells (one of several perovskite cell architectures designed to collect and store solar\npower), Lyndsey McMillon-Brown et al. describe a method for fabricating the cell's electronic transport layer (ETL) using a spray\ncoating. Conventional ETL fabrication is accomplished using a solution of nanoparticles. The process can result in a loss of up to\n80% of the solution, increasing the cost of manufacturing at scale—an issue that may be obviated by spray coating fabrication,\nwhich the researchers describe as \"highly reproducible, concise, and practical.\"",
     "question": "What does the text most strongly suggest about conventional ETL fabrication?",
     "options": [
-      "A. It is less suitable for manufacturing large volumes of planar p-i-n perovskite solar cells than an alternative fabrication method",
+      "A. It is less suitable for manufacturing large volumes of planar p-i-n perovskite solar cells than an alternative fabrication method may be.",
       "B. It is more expensive when manufacturing at scale than are processes for fabricating ETLs used in other perovskite solar cell architectures.",
       "C. It typically entails a greater loss of nanoparticle solution than do other established approaches for ETL fabrication.",
       "D. It is somewhat imprecise and therefore limits the potential effectiveness of p-i-n planar perovskite solar cells at capturing and storing solar power."
@@ -2374,7 +2397,7 @@ const questionBank_II = [
     "passage": "Philosophers note that many people have an intuitive sense that while we ought not to lie, there may be circumstances in which\nlying is permissible. If this intuition is correct and we lack an inviolable duty to speak truthfully, what grounds opposition to lying in\nthe first place? Japa Pallikkathayil has advanced one answer by appealing to a duty to respect others' agential interests: the\npossession of false beliefs constrains agency, and thus we ought not to impede the formation of true beliefs unless doing so\nprevents a greater constraint on someone's agency or an otherwise impermissible end.",
     "question": "Which choice best states the main idea of the text?",
     "options": [
-      "A. One potential means of justifying opposition to lying is Pallikkathayil's argument that we have an obligation to respect other",
+      "A. One potential means of justifying opposition to lying is Pallikkathayil’s argument that we have an obligation to respect other people’s agency that entails a commitment to truthfulness except in certain circumstances.",
       "B. Many people have an intuitive sense that lying is permissible in some circumstances but lack a principled way to identify those circumstances, and Pallikkathayil's argument may provide a means of resolving that problem.",
       "C. Pallikkathayil's argument suggests that if we have a duty to respect other people's agential interests and if possession of false beliefs constrains agency, then we have an inviolable duty to speak truthfully.",
       "D. Pallikkathayil's argument shows that if our intuition that circumstances may make lying permissible is correct, then it is unclear whether there are any grounds for an opposition to lying in the first place."
@@ -2390,7 +2413,7 @@ const questionBank_II = [
     "passage": "Neurobiologists Laura Cuaya, Raúl Hernández-Pérez, and colleagues investigated the language detection abilities of eighteen\ndogs. The researchers monitored the brain activity of Joey (an Australian shepherd), Mini (a mixed breed), and other dogs while\nthe animals listened to three recordings: one of The Little Prince being read in Spanish, the second in Hungarian, and a third made\nup of short, randomly selected fragments of the first two, scrambled so that they didn't resemble human speech. Each dog was\nfamiliar with either Spanish or Hungarian, but not both. The team concluded that differences in dogs' anatomical features may\naffect their ability to distinguish speech from nonspeech.",
     "question": "Which finding from the study, if true, would most directly support the team's conclusion?",
     "options": [
-      "A. Long-headed dogs accustomed to hearing Spanish tended to show more brain activity when hearing Spanish than long-headed",
+      "A. Long-headed dogs accustomed to hearing Spanish tended to show more brain activity when hearing Spanish than long-headed dogs accustomed to hearing Hungarian showed when hearing Hungarian.",
       "B. Compared with shorter-headed dogs, longer-headed dogs showed a greater difference in brain activity when hearing either Spanish or Hungarian than when hearing the scrambled recording.",
       "C. The pattern of brain activity that long-headed dogs showed when hearing the scrambled recording was different from the pattern of brain activity that short-headed dogs showed when hearing the language they were accustomed to.",
       "D. Compared with shorter-headed dogs, longer-headed dogs showed a greater difference in brain activity when hearing the language they were accustomed to than when hearing the other language."
@@ -2470,7 +2493,7 @@ const questionBank_II = [
     "passage": "Many archaeologists will tell you that categorizing excavated fragments of pottery by style, period, and what objects they belong to\nrelies not only on standard criteria, but also on instinct developed over years of practice. In a recent study, however, researchers\ntrained a deep-learning computer model on thousands of images of pottery fragments and found that it could categorize them as\naccurately as a team of expert archaeologists. Some archaeologists have expressed concern that they might be replaced by such\ncomputer models, but the researchers claim that outcome is highly unlikely.",
     "question": "Which finding, if true, would most directly support the researchers' claim?",
     "options": [
-      "A. In the researchers' study, the model was able to categorize the pottery fragments much more quickly than the archaeologists",
+      "A. In the researchers’ study, the model was able to categorize the pottery fragments much more quickly than the archaeologists could.",
       "B. In the researchers' study, neither the model nor the archeologists were able to accurately categorize all the pottery fragments that were presented.",
       "C. A survey of archaeologists showed that categorizing pottery fragments limits the amount of time they can dedicate to other important tasks that only human experts can do.",
       "D. A survey of archaeologists showed that few of them received dedicated training in how to properly categorize pottery fragments."
@@ -2502,7 +2525,7 @@ const questionBank_II = [
     "passage": "Black beans (Phaseolus vulgaris) are a nutritionally dense food, but they are difficult to digest in part because of their high levels\nof soluble fiber and compounds like raffinose. They also contain antinutrients like tannins and trypsin inhibitors, which interfere\nwith the body's ability to extract nutrients from foods. In a research article, Marisela Granito and Glenda Álvarez from Simón\nBolívar University in Venezuela claim that inducing fermentation of black beans using lactic acid bacteria improves the digestibility\nof the beans and makes them more nutritious.",
     "question": "Which finding from Granito and Álvarez's research, if true, would most directly support their claim?",
     "options": [
-      "A. When cooked, fermented beans contained significantly more trypsin inhibitors and tannins but significantly less soluble fiber",
+      "A. When cooked, fermented beans contained significantly more trypsin inhibitors and tannins but significantly less soluble fiber and raffinose than nonfermented beans.",
       "B. Fermented beans contained significantly less soluble fiber and raffinose than nonfermented beans, and when cooked, the fermented beans also displayed a significant reduction in trypsin inhibitors and tannins.",
       "C. When the fermented beans were analyzed, they were found to contain two microorganisms, Lactobacillus casei and Lactobacillus plantarum, that are theorized to increase the amount of nitrogen absorbed by the gut after eating beans.",
       "D. Both fermented and nonfermented black beans contained significantly fewer trypsin inhibitors and tannins after being cooked at high pressure."
@@ -2577,12 +2600,13 @@ const questionBank_II = [
   },
   {
     "id": "56f477fb",
+    "image": "assets/coeq_56f477fb.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Hard",
     "passage": "Distribution of Ecosystem Services Affected by Invasive Species by Service Type\n\nRegion (Overall) Provisioning (75%) Regulating (21%) Cultural (4%)\n\nWest 73% 27% 0%\n\nNorth 88% 12% 0%\n\nSouth 79% 14% 7%\n\nEast 83% 6% 11%\n\nCentral 33% 67% 0%\n\nTo assess the impact of invasive species on ecosystems in Africa, Benis N. Egoh and colleagues reviewed government reports\nfrom those nations about how invasive species are undermining ecosystem services (aspects of the ecosystem on which\nresidents depend). The services were sorted into three categories: provisioning (material resources from the ecosystem),\nregulating (natural processes such as cleaning the air or water), and cultural (nonmaterial benefits of ecosystems). Egoh and her\nteam assert that countries in each region reported effects on provisioning services and that provisioning services represent the\nmajority of the reported services.",
     "question": "Which choice best describes data from the table that support Egoh and colleagues' assertion?",
     "options": [
-      "A. Provisioning services represent 73% of the services reported for the West region and 33% of those for the Central region, but",
+      "A. Provisioning services represent 73% of the services reported for the West region and 33% of those for the Central region, but they represent 75% of the services reported overall.",
       "B. None of the percentages shown for provisioning services are lower than 33%, and the overall percentage shown for provisioning services is 75%.",
       "C. Provisioning services are shown for each region, while no cultural services are shown for some regions.",
       "D. The greatest percentage shown for provisioning services is 88% for the North region, and the least shown for provisioning services is 33% for the Central region."
@@ -2593,7 +2617,8 @@ const questionBank_II = [
   },
   {
     "id": "35ec767c",
-    "skill": "Command of Evidence — Textual",
+    "image": "assets/fig_35ec767c.png",
+    "skill": "Command of Evidence — Quantitative",
     "difficulty": "Hard",
     "passage": "Corn-Related Vocabulary in Various Southeastern Languages\n\nLanguage Word (language) English Proposed origin in vocabulary of\n family translation the Totozoquean language family\n\nMuskogean tanchi' (Chickasaw); tanchi (Choctaw); corn no\n\n vce (Muscogee, pronounced \"uh-chi\")\n\nIroquoian se-lu (Cherokee) corn no\n\nCaddoan -k'as- (Caddo) dried corn yes\n\nChitimacha k'asma (Chitimacha) corn yes\n\nIn Caddo, a language from what is now the US Southeast, vocabulary pertaining to corn cultivation resembles equivalent\nvocabulary in the Totozoquean language family in Mexico. This resemblance is perhaps attributable to cultural contact: such\nwords could have entered Caddo through the intermediary of the neighboring but unrelated Chitimacha language, concurrent with\nthe dissemination of corn itself from Mexico into the Southeast after 700 CE. That the vocabulary pertaining to domestic crops\naccompanies them as they diffuse into new regions is an established phenomenon globally. Crops may also be decoupled from\nvocabulary altogether: corn cultivation became ubiquitous among the Southeastern tribes, yet ______",
     "question": "Which choice most effectively uses data from the table to complete the statement?",
@@ -2627,10 +2652,10 @@ const questionBank_II = [
     "id": "378c66d5",
     "skill": "Command of Evidence — Textual",
     "difficulty": "Hard",
-    "passage": "A member of the Otomi, an Indigenous people in Central Mexico, Octavio Medellín immigrated to the United States as a child, and\nhis sculpture bears the impress of traditions on both sides of the border: US-based modernist sculpture, Mexican modernist\npainting, Otomi art, and the ancient sculpture of other Mexican Indigenous peoples, including the Maya. In his 1950 masterpiece\nHistory of Mexico, Medellín fuses these influences into a style so idiosyncratic that it resists efforts to view his work through the\nlens of nationality or cultural identity. Artists, he insisted, should strive for individual expression, even as they draw inspiration from\ntheir heritage and the communities where they live and work.",
+    "passage": "A member of the Otomi, an Indigenous people in Central Mexico, Octavio Medellín immigrated to the United States as a child, and\nhis sculpture bears the impress of traditions on both sides of the border: US-based modernist sculpture, Mexican modernist\npainting, Otomi art, and the ancient sculpture of other Mexican Indigenous peoples, including the Maya. <u>In his 1950 masterpiece\nHistory of Mexico, Medellín fuses these influences into a style so idiosyncratic that it resists efforts to view his work through the\nlens of nationality or cultural identity.</u> Artists, he insisted, should strive for individual expression, even as they draw inspiration from\ntheir heritage and the communities where they live and work.",
     "question": "Which quotation from an art critic most directly challenges the underlined claim in the text?",
     "options": [
-      "A. \"Although a number of ancient Indigenous artistic traditions pictured human forms in profile, the forms populating the surface",
+      "A. “Although a number of ancient Indigenous artistic traditions pictured human forms in profile, the forms populating the surface of A History of Mexico suggest a specifically Maya influence.”",
       "B. \"In A History of Mexico, the synthesis of ancient and modernist traditions functions as a stylistic parallel to the work's subject matter: a survey of centuries of Mexican history.\"",
       "C. \"Many critics focus on Indigenous influences in A History of Mexico and other key works by Medellín to the exclusion of influences from non-Indigenous art.\"",
       "D. \"While A History of Mexico features modernist motifs, it relies primarily on angular human forms in profile—a staple of Maya sculpture—and thus invites classification as Indigenous art.\""
@@ -2646,7 +2671,7 @@ const questionBank_II = [
     "passage": "Arthurian legends (tales related to the character of King Arthur) derive from many sources, such as Vita Sancti Cadoci, composed\nin the 11th century, and Culhwch and Olwen from the second half of the 12th century. One of the most significant sources,\nGeoffrey of Monmouth's History of the Kings of Britain, was written in the 1130s; some material from it was later adapted by the\nNorman poet Wace into the Roman de Brut in 1155. But Wace didn't merely adapt History, he added to it as well, introducing the\nfamous Round Table at which Arthur's knights assembled, which suggests that ______",
     "question": "Which choice most logically completes the text?",
     "options": [
-      "A. Roman de Brut is more historically accurate than History, because Culhwch and Olwen had not been written when Geoffrey of",
+      "A. Roman de Brut is more historically accurate than History, because Culhwch and Olwen had not been written when Geoffrey of Monmouth was writing his work.",
       "B. Geoffrey of Monmouth was unaware of stories of the Round Table when composing his History, though historians know that works containing such stories were available to him.",
       "C. Geoffrey of Monmouth's accounts of Arthurian legends in his History are more similar overall in content to the accounts in Culhwch and Olwen than they are to the accounts in Roman de Brut.",
       "D. the Arthurian legends that the author of Vita Sancti Cadoci drew on would not have featured the Round Table."
@@ -2694,7 +2719,7 @@ const questionBank_II = [
     "passage": "In a study of new technology adoption, Davit Marikyan et al. examined negative disconfirmation (which occurs when experiences\nfall short of one's expectations) to determine whether it could lead to positive outcomes for users. The team focused on\nestablished users of \"smart home\" technology, which presents inherent utilization challenges but tends to attract users with high\nexpectations, often leading to feelings of dissonance. The researchers found that many users employed cognitive mechanisms to\nmitigate those feelings, ultimately reversing their initial sense of disappointment.",
     "question": "Which choice best states the main idea of the text?",
     "options": [
-      "A. Research suggests that most users of smart home technology will not achieve a feeling of satisfaction given the utilization",
+      "A. Research suggests that most users of smart home technology will not achieve a feeling of satisfaction given the utilization challenges of such technology.",
       "B. Although most smart home technology is aimed at meeting or exceeding users' high expectations, those expectations in general remain poorly understood.",
       "C. Research suggests that users with high expectations for a new technology can feel content with that technology even after experiencing negative disconfirmation.",
       "D. Although negative disconfirmation has often been studied, little is known about the cognitive mechanisms shaping users' reactions to it in the context of new technology adoption."
@@ -2737,6 +2762,7 @@ const questionBank_II = [
   },
   {
     "id": "cca6fae9",
+    "image": "assets/coeq_cca6fae9.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Hard",
     "passage": "Delta 15-N Values in Seagrass Samples from Four Sites on the Yucatan, 2016–2017\n\nSite February 2016 October 2016 February 2017 October 2017\n\nAkumal Bay no data available 3.3 2.0 6.3\n\nMahahual 0.7 no data available 2.5 3.4\n\nTulum 6.1 5.9 2.3 5.5\n\nXahuayxol 0.9 0.3 −0.9 1.4\n\nBecause water from natural, uncontaminated sources is less enriched with the stable nitrogen isotope 15N than wastewater from\n\nhuman activities is, the presence of such wastewater in nature can be detected by examining delta 15-N values (a measure of the\nratio of 15N to 14N) in plants. Karla A. Camacho-Cruz and colleagues assessed delta 15-N values in the seagrass Thalassia\n\ntestudinum from sites on Mexico's Yucatan peninsula with intermediate tourism development, including Akumal Bay and Tulum,\n\nand low tourism development, including Mahahual and Xahuayxol, throughout 2016 and 2017. The data suggest that the\n\nintermediate-tourism sites experienced influxes of human wastewater. However, the researchers concluded that this happened\n\nintermittently.",
@@ -2753,6 +2779,7 @@ const questionBank_II = [
   },
   {
     "id": "b2e54b50",
+    "image": "assets/coeq_b2e54b50.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Hard",
     "passage": "Correlations Between Congestion Ratings and Features of the Crowd\n in Raters' Immediate Vicinity\n\nCrowd feature Before obstacle After obstacle Overall\n\nDensity 0.8592 0.7308 0.7447\n\nVelocity −0.9357 −0.9518 −0.8587\n\nResearcher Xiaolu Jia and colleagues monitored individuals' velocity and the surrounding crowd density as a group of study\nparticipants walked through a space and navigated around an obstacle. Participants rated how congested it seemed before the\nobstacle, after the obstacle, and overall, and the researchers correlated those ratings with velocity and density. (Correlations range\nfrom −1 to 1, with greater distance from 0 indicating greater strength). The researchers concluded that the correlations with\nvelocity are stronger than those with density.",
@@ -2785,6 +2812,7 @@ const questionBank_II = [
   },
   {
     "id": "2c06139b",
+    "image": "assets/coeq_2c06139b.png",
     "skill": "Command of Evidence — Quantitative",
     "difficulty": "Hard",
     "passage": "Tadpole Body Mass and Toxin Production after Three Weeks in Ponds\n\n Average bufadienolide\n\n Average tadpole Average number of Average amount of concentration (nanograms\n\nPopulation body mass distinct bufadienolide bufadienolide per per milligram of tadpole\n density\n (milligrams) toxins per tadpole tadpole (nanograms) body mass)\n\nHigh 193.87 22.69 5,815.51 374.22\n\nMedium 254.56 21.65 5,525.72 230.10\n\nLow 258.97 22.08 4,664.99 171.43\n\nEcologist Veronika Bókony and colleagues investigated within-species competition among common toads (Bufo bufo), a species\nthat secretes various unpleasant-tasting toxins called bufadienolides in response to threats. The researchers tested B. bufo\ntadpoles' responses to different levels of competition by creating ponds with different tadpole population densities but a fixed\namount of food. Based on analysis of the tadpoles after three weeks, the researchers concluded that increased competition drove\nbufadienolide production at the expense of growth.",
@@ -2838,9 +2866,9 @@ const questionBank_II = [
     "passage": "Electra is a circa 420–410 BCE play by Sophocles, translated in 1870 by R.C. Jebb. Electra, who is in mourning for her dead father\nand her long-absent brother, is aware of the intensity of her grief but believes it to be justified: ______",
     "question": "Which quotation from Electra most effectively illustrates the claim?",
     "options": [
-      "A. \"O thou pure sunlight, and thou air, earth's canopy, how often have ye heard the strains of my lament, the wild blows dealt",
+      "A. “O thou pure sunlight, and thou air, earth’s canopy, how often have ye heard the strains of my lament, the wild blows dealt against this bleeding breast, when dark night fails!”",
       "B. \"Send to me my brother; for I have no more the strength to bear up alone against the load of grief that weighs me down.\"",
-      "C. \"I know my own passion, it escapes me not; but, seeing that the causes are so dire, will never curb these frenzied plaints, while",
+      "C. “I know my own passion, it escapes me not; but, seeing that the causes are so dire, will never curb these frenzied plaints, while life is in me.”",
       "D. \"But never will I cease from dirge and sore lament, while I look on the trembling rays of the bright stars, or on this light of day.\""
     ],
     "answer": "C",

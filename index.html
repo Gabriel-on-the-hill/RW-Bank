@@ -132,6 +132,10 @@ header {
 .chip[data-diff="Easy"]   .chip-dot { background: var(--diff-Easy); }
 .chip[data-diff="Medium"] .chip-dot { background: var(--diff-Medium); }
 .chip[data-diff="Hard"]   .chip-dot { background: var(--diff-Hard); }
+.chip[data-origin] .chip-dot { background: var(--text-faint); }
+.chip[data-origin="provisional"] .chip-dot {
+  background: white; border: 1.5px dashed var(--text-faint);
+}
 
 .chip.active { color: white; border-color: transparent; }
 .chip[data-bank="CON"].active { background: var(--bank-CON); }
@@ -141,7 +145,8 @@ header {
 .chip[data-diff="Easy"].active   { background: var(--diff-Easy); }
 .chip[data-diff="Medium"].active { background: var(--diff-Medium); }
 .chip[data-diff="Hard"].active   { background: var(--diff-Hard); }
-.chip.active .chip-dot { background: white; }
+.chip[data-origin].active { background: var(--text-muted); }
+.chip.active .chip-dot { background: white; border-color: white; }
 
 /* ---------- Main ---------- */
 main {
@@ -193,6 +198,25 @@ main {
   background: #eef2f7; color: var(--text-muted);
   text-transform: none; letter-spacing: 0; font-weight: 600;
 }
+/* Classifier-assigned difficulty, not confirmed against the College Board label.
+   The difficulty tag beside it is a guess, and the tutor has to be able to see that. */
+.tag-prov {
+  background: white; color: var(--text-muted);
+  border: 1.5px dashed var(--border-strong);
+  text-transform: none; letter-spacing: 0; font-weight: 600;
+}
+.card.provisional .tag-diff-Easy,
+.card.provisional .tag-diff-Medium,
+.card.provisional .tag-diff-Hard { opacity: 0.55; }
+
+.figure {
+  margin: 0 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+.figure img { display: block; width: 100%; height: auto; }
 
 .passage {
   white-space: pre-line;
@@ -320,6 +344,8 @@ mark {
       <button class="chip" type="button" data-diff="Easy"><span class="chip-dot"></span>Easy</button>
       <button class="chip" type="button" data-diff="Medium"><span class="chip-dot"></span>Medium</button>
       <button class="chip" type="button" data-diff="Hard"><span class="chip-dot"></span>Hard</button>
+      <button class="chip" type="button" data-origin="confirmed"><span class="chip-dot"></span>Confirmed difficulty</button>
+      <button class="chip" type="button" data-origin="provisional"><span class="chip-dot"></span>Provisional difficulty</button>
     </div>
   </div>
 </header>
@@ -330,6 +356,14 @@ mark {
 <script src="data-craft-structure.js"></script>
 <script src="data-expression-of-ideas.js"></script>
 <script src="data-info-ideas.js"></script>
+
+<!-- The extension banks. Each one ends with `questionBank_X.push(...questionBank_X_EXT)`,
+     so it appends itself to the core bank above and there is nothing extra to wire up here.
+     They MUST load after the four core files, or the push has nothing to push into. -->
+<script src="data-conventions-ext.js"></script>
+<script src="data-craft-structure-ext.js"></script>
+<script src="data-expression-of-ideas-ext.js"></script>
+<script src="data-info-ideas-ext.js"></script>
 
 <script>
 (function () {
@@ -356,7 +390,8 @@ mark {
       (q.explanation || '') + ' ' +
       (q.skill || '') + ' ' +
       (q.strategy || '') + ' ' +
-      (q.ruleType || q.trapName || '')
+      (q.ruleType || q.trapName || '') + ' ' +
+      (q.source ? [q.source.book, q.source.ref, q.source.questionPage].filter(Boolean).join(' ') : '')
     ).toLowerCase();
   });
 
@@ -373,9 +408,16 @@ mark {
     query: '',
     banks: new Set(),
     diffs: new Set(),
+    origins: new Set(),
     shown: PAGE,
     filtered: ALL,
   };
+
+  // 'provisional' is the extension bank's own marker: the difficulty was assigned by a
+  // classifier, not read off a College Board label. Everything else is confirmed.
+  function originOf(q) {
+    return q.difficultyStatus === 'provisional' ? 'provisional' : 'confirmed';
+  }
 
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, c => ({
@@ -401,10 +443,12 @@ mark {
     const terms = getTerms();
     const hasBank = state.banks.size > 0;
     const hasDiff = state.diffs.size > 0;
+    const hasOrigin = state.origins.size > 0;
 
     state.filtered = ALL.filter(item => {
       if (hasBank && !state.banks.has(item._bank)) return false;
       if (hasDiff && !state.diffs.has(item.difficulty)) return false;
+      if (hasOrigin && !state.origins.has(originOf(item))) return false;
       for (let i = 0; i < terms.length; i++) {
         if (!item._haystack.includes(terms[i])) return false;
       }
@@ -419,6 +463,21 @@ mark {
   function renderCard(q, terms) {
     const skillTag    = q.skill    ? `<span class="tag tag-skill">${escapeHtml(q.skill)}</span>` : '';
     const strategyTag = q.strategy ? `<span class="tag tag-skill">${escapeHtml(q.strategy)}</span>` : '';
+    const ruleTag     = q.ruleType ? `<span class="tag tag-skill">${escapeHtml(q.ruleType)}</span>` : '';
+
+    const provisional = originOf(q) === 'provisional';
+    const provTag = provisional
+      ? `<span class="tag tag-prov" title="Difficulty assigned by classifier, not confirmed">difficulty: provisional</span>`
+      : '';
+    const sourceTag = q.source && q.source.book
+      ? `<span class="tag tag-skill">${escapeHtml(q.source.book)}${q.source.questionPage ? ' p.' + escapeHtml(q.source.questionPage) : ''}</span>`
+      : '';
+
+    // Command of Evidence — Quantitative questions carry a chart as an image; the passage
+    // text alone is an OCR transcript of it and reads as noise without the figure.
+    const figureHtml = q.image
+      ? `<figure class="figure"><img src="${escapeHtml(q.image)}" alt="Figure for this question" loading="lazy"></figure>`
+      : '';
 
     const optionsHtml = (q.options || []).map(opt => {
       const m = String(opt).match(/^([A-D])\./);
@@ -431,12 +490,13 @@ mark {
       </div>`;
     }).join('');
 
-    return `<article class="card" data-bank="${q._bank}">
+    return `<article class="card${provisional ? ' provisional' : ''}" data-bank="${q._bank}">
       <div class="card-meta">
         <span class="tag tag-bank-${q._bank}">${escapeHtml(q._bankName)}</span>
         <span class="tag tag-diff-${q.difficulty}">${escapeHtml(q.difficulty)}</span>
-        ${skillTag}${strategyTag}
+        ${provTag}${skillTag}${ruleTag}${strategyTag}${sourceTag}
       </div>
+      ${figureHtml}
       ${q.passage ? `<div class="passage">${highlight(q.passage, terms)}</div>` : ''}
       <div class="question">${highlight(q.question, terms)}</div>
       <div class="options">${optionsHtml}</div>
@@ -450,7 +510,7 @@ mark {
   function render() {
     const total = state.filtered.length;
     const shown = Math.min(state.shown, total);
-    $count.textContent = (total === TOTAL && !state.query && !state.banks.size && !state.diffs.size)
+    $count.textContent = (total === TOTAL && !state.query && !state.banks.size && !state.diffs.size && !state.origins.size)
       ? `${TOTAL} questions`
       : `${total} of ${TOTAL}`;
 
@@ -490,6 +550,7 @@ mark {
     if (state.query)       params.set('q', state.query);
     if (state.banks.size)  params.set('bank', [...state.banks].join(','));
     if (state.diffs.size)  params.set('diff', [...state.diffs].join(','));
+    if (state.origins.size) params.set('origin', [...state.origins].join(','));
     const qs = params.toString();
     history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
   }
@@ -499,11 +560,13 @@ mark {
     state.query = params.get('q') || '';
     state.banks = new Set((params.get('bank') || '').split(',').filter(Boolean));
     state.diffs = new Set((params.get('diff') || '').split(',').filter(Boolean));
+    state.origins = new Set((params.get('origin') || '').split(',').filter(Boolean));
     $search.value = state.query;
     $clear.classList.toggle('visible', !!state.query);
     $filters.querySelectorAll('.chip').forEach(c => {
-      const b = c.dataset.bank, d = c.dataset.diff;
-      c.classList.toggle('active', (b && state.banks.has(b)) || (d && state.diffs.has(d)));
+      const b = c.dataset.bank, d = c.dataset.diff, o = c.dataset.origin;
+      c.classList.toggle('active',
+        (b && state.banks.has(b)) || (d && state.diffs.has(d)) || (o && state.origins.has(o)));
     });
   }
 
@@ -537,8 +600,10 @@ mark {
     if (!chip) return;
     const bank = chip.dataset.bank;
     const diff = chip.dataset.diff;
+    const origin = chip.dataset.origin;
     if (bank) state.banks.has(bank) ? state.banks.delete(bank) : state.banks.add(bank);
     if (diff) state.diffs.has(diff) ? state.diffs.delete(diff) : state.diffs.add(diff);
+    if (origin) state.origins.has(origin) ? state.origins.delete(origin) : state.origins.add(origin);
     chip.classList.toggle('active');
     state.shown = PAGE;
     applyFilters();

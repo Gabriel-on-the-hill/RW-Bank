@@ -2027,7 +2027,7 @@ const questionBank_EOI = [
     "passage": "While researching a topic, a student has taken the following notes:\n In the late 1890s, over 14,000 unique varieties of apples were grown in the US.\n The rise of industrial agriculture in the mid-1900s narrowed the range of commercially grown crops.\n Thousands of apple varieties considered less suitable for commercial growth were lost.\n Today, only 15 apple varieties dominate the market, making up 90% of apples purchased in the US.\n The Lost Apple Project, based in Washington State, attempts to find and grow lost apple varieties.",
     "question": "The student wants to emphasize the decline in unique apple varieties in the US and specify why this decline occurred. Which\nchoice most effectively uses relevant information from the notes to accomplish these goals?",
     "options": [
-      "A. The Lost Apple Project is dedicated to finding some of the apple varieties lost following a shift in agricultural practices in the",
+      "A. The Lost Apple Project is dedicated to finding some of the apple varieties lost following a shift in agricultural practices in the mid-1900s.",
       "B. While over 14,000 apple varieties were grown in the US in the late 1890s, only 15 unique varieties make up most of the apples sold today.",
       "C. Since the rise of industrial agriculture, US farmers have mainly grown the same few unique apple varieties, resulting in the loss of thousands of varieties less suitable for commercial growth.",
       "D. As industrial agriculture rose to prominence in the mid-1900s, the number of crops selected for cultivation decreased dramatically."
@@ -2044,7 +2044,7 @@ const questionBank_EOI = [
     "passage": "While researching a topic, a student has taken the following notes:\n Cecilia Vicuña is a multidisciplinary artist.\n In 1971, her first solo art exhibition, Pinturas, poemas y explicaciones, was shown at the Museo Nacional de Bellas Artes in\n Santiago, Chile.\n Her poetry collection Precario/Precarious was published in 1983 by Tanam Press.\n Her poetry collection Instan was published in 2002 by Kelsey St. Press.\n She lives part time in Chile, where she was born, and part time in New York.\n\nThe student wants to introduce the artist's 1983 poetry collection.",
     "question": "Which choice most effectively uses relevant information from\nthe notes to accomplish this goal?",
     "options": [
-      "A. Before she published the books Precario/Precarious (1983) and Instan (2002), Cecilia Vicuña exhibited visual art at the Museo",
+      "A. Before she published the books Precario/Precarious (1983) and Instan (2002), Cecilia Vicuña exhibited visual art at the Museo Nacional de Bellas Artes in Santiago, Chile.",
       "B. Cecilia Vicuña is a true multidisciplinary artist whose works include numerous poetry collections and visual art exhibitions.",
       "C. Published in 1983 by Tanam Press, Precario/Precarious is a collection of poetry by the multidisciplinary artist Cecilia Vicuña.",
       "D. In 1971, Cecilia Vicuña exhibited her first solo art exhibition, Pinturas, poemas y explicaciones, in Chile, her country of birth."
@@ -2078,7 +2078,7 @@ const questionBank_EOI = [
     "passage": "While researching a topic, a student has taken the following notes:\n Soo Sunny Park is a Korean American artist who uses light as her primary medium of expression.\n She created her work Unwoven Light in 2013.\n Unwoven Light featured a chain-link fence fitted with iridescent plexiglass tiles.\n When light passed through the fence, colorful prisms formed.\n\nThe student wants to describe Unwoven Light to an audience unfamiliar with Soo Sunny Park.",
     "question": "Which choice most effectively uses\nrelevant information from the notes to accomplish this goal?",
     "options": [
-      "A. Park's 2013 installation Unwoven Light, which included a chain-link fence and iridescent tiles made from plexiglass, featured",
+      "A. Park’s 2013 installation Unwoven Light, which included a chain-link fence and iridescent tiles made from plexiglass, featured light as its primary medium of expression.",
       "B. Korean American light artist Soo Sunny Park created Unwoven Light in 2013.",
       "C. The chain-link fence in Soo Sunny Park's Unwoven Light was fitted with tiles made from iridescent plexiglass.",
       "D. In Unwoven Light, a 2013 work by Korean American artist Soo Sunny Park, light formed colorful prisms as it passed through a fence Park had fitted with iridescent tiles."
