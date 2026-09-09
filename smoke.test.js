@@ -4,7 +4,7 @@
 // the screen, which is a separate failure and the one that bites in silence: the
 // -ext files append themselves via `questionBank_X.push(...)`, so a missing or
 // mis-ordered <script> tag drops 238 questions with no error anywhere. The count in
-// the header would just read 719 and look completely normal.
+// the header would just read 571 and look completely normal.
 //
 // Run it:
 //     npm install jsdom --prefix /tmp/j
@@ -36,7 +36,7 @@ const { document } = window;
 // would give each file its own scope and the -ext files' push() would find nothing.
 // A browser's classic scripts share one global lexical scope; this reproduces that.
 const srcs = [...document.querySelectorAll('script[src]')]
-  .map(el => require('fs').readFileSync(path.join(DIR, el.getAttribute('src')), 'utf8'));
+  .map(el => require('fs').readFileSync(path.join(DIR, el.getAttribute('src').split('?')[0]), 'utf8'));
 const inline = [...document.querySelectorAll('script:not([src])')].pop().textContent;
 // A probe, because those consts are not properties of window (see AGENTS.md).
 const probe = `window.__banks = { CON: questionBank_CON, CS: questionBank_CS,
@@ -52,8 +52,8 @@ ok('all four core banks loaded', BANK.CON && BANK.CS &&
 
 const total = BANK.CON.length + BANK.CS.length +
               BANK.EOI.length + BANK.II.length;
-ok('bank totals 957 (719 core + 238 extension)', total === 957, `got ${total}`);
-ok('header reports the new total', /957 questions/.test($count.textContent), $count.textContent);
+ok('bank totals 809 (571 core + 238 extension)', total === 809, `got ${total}`);
+ok('header reports the new total', /809 questions/.test($count.textContent), $count.textContent);
 
 const cards = document.querySelectorAll('.card');
 ok('first page renders 30 cards', cards.length === 30, `got ${cards.length}`);
@@ -82,7 +82,7 @@ setTimeout(() => {
     ok('provisional chip exists', !!chip);
     chip.dispatchEvent(new window.Event('click', { bubbles: true }));
     setTimeout(() => {
-      ok('provisional filter yields 238', /^238 of 957$/.test($count.textContent), $count.textContent);
+      ok('provisional filter yields 238', /^238 of 809$/.test($count.textContent), $count.textContent);
       const badges = document.querySelectorAll('.card .tag-prov');
       const shown = document.querySelectorAll('.card').length;
       ok('every provisional card is badged', badges.length === shown, `${badges.length}/${shown}`);
@@ -93,16 +93,26 @@ setTimeout(() => {
       chip.dispatchEvent(new window.Event('click', { bubbles: true }));
       conf.dispatchEvent(new window.Event('click', { bubbles: true }));
       setTimeout(() => {
-        ok('confirmed filter yields 719', /^719 of 957$/.test($count.textContent), $count.textContent);
+        ok('confirmed filter yields 571', /^571 of 809$/.test($count.textContent), $count.textContent);
         ok('no confirmed card is badged', document.querySelectorAll('.card .tag-prov').length === 0);
 
-        // The stale copy truncated options mid-sentence; the refreshed one must not.
-        const eoi = BANK.EOI.find(q => /Lost Apple Project/.test((q.options || []).join(' ')));
-        ok('truncated option text is repaired', eoi && /mid-1900s\./.test(eoi.options[0]),
-           eoi && eoi.options[0].slice(-30));
+        const aliasQuestion = Object.values(BANK).flat()
+          .find(q => q.difficultyStatus !== 'provisional' && q.altIds && q.altIds.length);
+        $search.value = aliasQuestion.altIds[0];
+        $search.dispatchEvent(new window.Event('input'));
+        setTimeout(() => {
+          ok('a retired id finds its canonical question', /^1 of 809$/.test($count.textContent), $count.textContent);
+          ok('the result displays the canonical id',
+             document.querySelector('.tag-id').textContent.includes(aliasQuestion.id));
 
-        console.log(fails ? `\n${fails} FAILED` : '\nall passed');
-        process.exit(fails ? 1 : 0);
+          // The stale copy truncated options mid-sentence; the refreshed one must not.
+          const eoi = BANK.EOI.find(q => /Lost Apple Project/.test((q.options || []).join(' ')));
+          ok('truncated option text is repaired', eoi && /mid-1900s\./.test(eoi.options[0]),
+             eoi && eoi.options[0].slice(-30));
+
+          console.log(fails ? `\n${fails} FAILED` : '\nall passed');
+          process.exit(fails ? 1 : 0);
+        }, 150);
       }, 150);
     }, 150);
   }, 150);

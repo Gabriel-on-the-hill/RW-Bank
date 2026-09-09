@@ -198,6 +198,11 @@ main {
   background: #eef2f7; color: var(--text-muted);
   text-transform: none; letter-spacing: 0; font-weight: 600;
 }
+.tag-id {
+  background: #f1f5f9; color: #64748b;
+  text-transform: none; letter-spacing: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
 /* Classifier-assigned difficulty, not confirmed against the College Board label.
    The difficulty tag beside it is a guess, and the tutor has to be able to see that. */
 .tag-prov {
@@ -352,18 +357,18 @@ mark {
 
 <main id="results"></main>
 
-<script src="data-conventions.js"></script>
-<script src="data-craft-structure.js"></script>
-<script src="data-expression-of-ideas.js"></script>
-<script src="data-info-ideas.js"></script>
+<script src="data-conventions.js?v=20260909"></script>
+<script src="data-craft-structure.js?v=20260909"></script>
+<script src="data-expression-of-ideas.js?v=20260909"></script>
+<script src="data-info-ideas.js?v=20260909"></script>
 
 <!-- The extension banks. Each one ends with `questionBank_X.push(...questionBank_X_EXT)`,
      so it appends itself to the core bank above and there is nothing extra to wire up here.
      They MUST load after the four core files, or the push has nothing to push into. -->
-<script src="data-conventions-ext.js"></script>
-<script src="data-craft-structure-ext.js"></script>
-<script src="data-expression-of-ideas-ext.js"></script>
-<script src="data-info-ideas-ext.js"></script>
+<script src="data-conventions-ext.js?v=20260909"></script>
+<script src="data-craft-structure-ext.js?v=20260909"></script>
+<script src="data-expression-of-ideas-ext.js?v=20260909"></script>
+<script src="data-info-ideas-ext.js?v=20260909"></script>
 
 <script>
 (function () {
@@ -391,6 +396,10 @@ mark {
       (q.skill || '') + ' ' +
       (q.strategy || '') + ' ' +
       (q.ruleType || q.trapName || '') + ' ' +
+      (q.id || '') + ' ' +
+      (q.altIds || []).join(' ') + ' ' +
+      (q.origin || '') + ' ' +
+      (q.psatDifficultyFrom || '') + ' ' +
       (q.source ? [q.source.book, q.source.ref, q.source.questionPage].filter(Boolean).join(' ') : '')
     ).toLowerCase();
   });
@@ -472,6 +481,10 @@ mark {
     const sourceTag = q.source && q.source.book
       ? `<span class="tag tag-skill">${escapeHtml(q.source.book)}${q.source.questionPage ? ' p.' + escapeHtml(q.source.questionPage) : ''}</span>`
       : '';
+    const idTag = q.id ? `<span class="tag tag-id">#${escapeHtml(q.id)}</span>` : '';
+    const aliasesHtml = (q.altIds || []).length
+      ? `<div class="explanation open"><strong>Retired IDs:</strong> ${highlight(q.altIds.join(', '), terms)}</div>`
+      : '';
 
     // Command of Evidence — Quantitative questions carry a chart as an image; the passage
     // text alone is an OCR transcript of it and reads as noise without the figure.
@@ -494,7 +507,7 @@ mark {
       <div class="card-meta">
         <span class="tag tag-bank-${q._bank}">${escapeHtml(q._bankName)}</span>
         <span class="tag tag-diff-${q.difficulty}">${escapeHtml(q.difficulty)}</span>
-        ${provTag}${skillTag}${ruleTag}${strategyTag}${sourceTag}
+        ${provTag}${skillTag}${ruleTag}${strategyTag}${sourceTag}${idTag}
       </div>
       ${figureHtml}
       ${q.passage ? `<div class="passage">${highlight(q.passage, terms)}</div>` : ''}
@@ -504,6 +517,7 @@ mark {
         <button class="explain-toggle" type="button">▸ Show explanation</button>
         <div class="explanation">${highlight(q.explanation, terms)}</div>
       ` : ''}
+      ${aliasesHtml}
     </article>`;
   }
 

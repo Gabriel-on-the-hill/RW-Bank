@@ -10,7 +10,8 @@ Checks every question for:
   4. No duplicate IDs — within a file or anywhere across all eight.
   5. Required fields present and non-empty.
   6. Every referenced `image` file actually exists in assets/.
-  7. `difficultyStatus` is one of the values the page knows how to render.
+  7. Merge provenance, PSAT mapping derivation, and trust status are valid.
+  8. Retired alias IDs are unique and do not collide with canonical IDs.
 
 The extension banks are parsed too, and they need a different parser: each one
 ends with `questionBank_X.push(...questionBank_X_EXT);` after the array literal,
@@ -36,8 +37,11 @@ FILES = [
     ('II+',  'data-info-ideas-ext.js',          'questionBank_II_EXT',  True),
 ]
 
-REQUIRED = ['id', 'question', 'options', 'answer']
-VALID_STATUS = (None, 'confirmed', 'provisional')
+REQUIRED = ['id', 'question', 'options', 'answer', 'difficulty', 'origin',
+            'psatDifficulty', 'psatDifficultyFrom']
+VALID_STATUS = (None, 'official', 'provisional')
+VALID_ORIGIN = ('cb-psat89', 'cb-sat', 'book-ugsg')
+VALID_DERIVATION = ('native', 'mapped-from-sat')
 
 
 def extract_array(text, varname):
@@ -87,6 +91,7 @@ all_ids = {}        # id -> (bank, index)
 bank_totals = {}
 images = set()
 provisional_count = 0
+aliases = {}
 
 for code, path, varname, is_ext in FILES:
     if not os.path.exists(os.path.join(HERE, path)):
@@ -130,6 +135,19 @@ for code, path, varname, is_ext in FILES:
         if is_ext and status != 'provisional':
             warnings.append(f"{loc}: extension question without difficultyStatus='provisional'")
 
+        if q.get('origin') not in VALID_ORIGIN:
+            issues.append(f"{loc}: unknown origin {q.get('origin')!r}")
+        if q.get('psatDifficulty') not in ('Easy', 'Medium', 'Hard'):
+            issues.append(f"{loc}: invalid psatDifficulty {q.get('psatDifficulty')!r}")
+        if q.get('psatDifficultyFrom') not in VALID_DERIVATION:
+            issues.append(f"{loc}: invalid psatDifficultyFrom {q.get('psatDifficultyFrom')!r}")
+        for alias in q.get('altIds') or []:
+            if alias == qid:
+                issues.append(f"{loc}: canonical id repeated in altIds")
+            elif alias in aliases and aliases[alias] != qid:
+                issues.append(f"{loc}: alias {alias} also belongs to {aliases[alias]}")
+            aliases[alias] = qid
+
         img = q.get('image')
         if img:
             images.add(img)
@@ -157,6 +175,10 @@ for code, path, varname, is_ext in FILES:
         if qid in all_ids and all_ids[qid][0] != code:
             issues.append(f"{loc}: duplicate ID across banks — also in {all_ids[qid][0]}[{all_ids[qid][1]}]")
         all_ids[qid] = (code, i)
+
+for alias, canonical in aliases.items():
+    if alias in all_ids:
+        issues.append(f"alias {alias} for {canonical} collides with a canonical id")
 
 # An image sitting in assets/ that no question points at is dead weight in the
 # repo, not a broken page — a warning, never an issue.
