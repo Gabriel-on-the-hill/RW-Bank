@@ -24,12 +24,6 @@
   --diff-Medium: #f59e0b; /* amber */
   --diff-Hard:   #ef4444; /* red   */
 
-  --correct-bg: #ecfdf5;
-  --correct-border: #10b981;
-  --correct-text: #065f46;
-
-  --highlight: #fde68a;
-
   --shadow-sm: 0 1px 2px rgba(15,23,42,0.04);
   --shadow:    0 4px 14px rgba(15,23,42,0.06);
 
@@ -247,12 +241,6 @@ main {
   font-size: 14px; line-height: 1.5;
   align-items: flex-start;
 }
-.option.correct {
-  background: var(--correct-bg);
-  border-color: var(--correct-border);
-  color: var(--correct-text);
-  font-weight: 500;
-}
 .option-letter {
   flex-shrink: 0;
   width: 24px; height: 24px;
@@ -260,9 +248,6 @@ main {
   background: #f1f5f9; color: var(--text-muted);
   font-size: 12px; font-weight: 700;
   display: flex; align-items: center; justify-content: center;
-}
-.option.correct .option-letter {
-  background: var(--correct-border); color: white;
 }
 .option-text { flex: 1; white-space: pre-line; word-break: break-word; }
 
@@ -287,13 +272,6 @@ main {
   color: var(--text);
 }
 .explanation.open { display: block; }
-
-mark {
-  background: var(--highlight);
-  color: inherit;
-  padding: 0 1px;
-  border-radius: 2px;
-}
 
 .load-more {
   display: block; width: 100%;
@@ -433,14 +411,13 @@ mark {
       '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
     })[c]);
   }
-  function escapeRegex(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 
-  function highlight(text, terms) {
-    const html = escapeHtml(text || '');
-    if (!terms.length) return html;
-    const pattern = terms.map(escapeRegex).join('|');
-    const re = new RegExp(pattern, 'gi');
-    return html.replace(re, m => `<mark>${m}</mark>`);
+  // Results render as plain text: no search-term marks, and no visual flag on
+  // the correct option. The answer is still stated in the explanation
+  // ("Choice C is the best answer..."), which is where a student should have
+  // to go to find it.
+  function highlight(text) {
+    return escapeHtml(text || '');
   }
 
   function getTerms() {
@@ -469,7 +446,7 @@ mark {
     return String(opt).replace(/^[A-D]\.\s*/, '');
   }
 
-  function renderCard(q, terms) {
+  function renderCard(q) {
     const skillTag    = q.skill    ? `<span class="tag tag-skill">${escapeHtml(q.skill)}</span>` : '';
     const strategyTag = q.strategy ? `<span class="tag tag-skill">${escapeHtml(q.strategy)}</span>` : '';
     const ruleTag     = q.ruleType ? `<span class="tag tag-skill">${escapeHtml(q.ruleType)}</span>` : '';
@@ -483,7 +460,7 @@ mark {
       : '';
     const idTag = q.id ? `<span class="tag tag-id">#${escapeHtml(q.id)}</span>` : '';
     const aliasesHtml = (q.altIds || []).length
-      ? `<div class="explanation open"><strong>Retired IDs:</strong> ${highlight(q.altIds.join(', '), terms)}</div>`
+      ? `<div class="explanation open"><strong>Retired IDs:</strong> ${highlight(q.altIds.join(', '))}</div>`
       : '';
 
     // Command of Evidence — Quantitative questions carry a chart as an image; the passage
@@ -496,10 +473,9 @@ mark {
       const m = String(opt).match(/^([A-D])\./);
       const letter = m ? m[1] : '';
       const text = stripOptionPrefix(opt);
-      const isCorrect = letter === q.answer;
-      return `<div class="option${isCorrect ? ' correct' : ''}">
+      return `<div class="option">
         <div class="option-letter">${letter}</div>
-        <div class="option-text">${highlight(text, terms)}</div>
+        <div class="option-text">${highlight(text)}</div>
       </div>`;
     }).join('');
 
@@ -510,12 +486,12 @@ mark {
         ${provTag}${skillTag}${ruleTag}${strategyTag}${sourceTag}${idTag}
       </div>
       ${figureHtml}
-      ${q.passage ? `<div class="passage">${highlight(q.passage, terms)}</div>` : ''}
-      <div class="question">${highlight(q.question, terms)}</div>
+      ${q.passage ? `<div class="passage">${highlight(q.passage)}</div>` : ''}
+      <div class="question">${highlight(q.question)}</div>
       <div class="options">${optionsHtml}</div>
       ${q.explanation ? `
         <button class="explain-toggle" type="button">▸ Show explanation</button>
-        <div class="explanation">${highlight(q.explanation, terms)}</div>
+        <div class="explanation">${highlight(q.explanation)}</div>
       ` : ''}
       ${aliasesHtml}
     </article>`;
@@ -533,9 +509,8 @@ mark {
       return;
     }
 
-    const terms = getTerms();
     const slice = state.filtered.slice(0, shown);
-    let html = slice.map(item => renderCard(item, terms)).join('');
+    let html = slice.map(item => renderCard(item)).join('');
 
     if (shown < total) {
       const remaining = total - shown;
