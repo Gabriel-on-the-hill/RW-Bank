@@ -52,8 +52,16 @@ ok('all four core banks loaded', BANK.CON && BANK.CS &&
 
 const total = BANK.CON.length + BANK.CS.length +
               BANK.EOI.length + BANK.II.length;
-ok('bank totals 809 (571 core + 238 extension)', total === 809, `got ${total}`);
-ok('header reports the new total', /809 questions/.test($count.textContent), $count.textContent);
+// Read every configured bank file independently of the page's script tags.
+const bankContext = require('vm').createContext({});
+['craft-structure', 'expression-of-ideas', 'info-ideas', 'conventions'].forEach(name => {
+  ['', '-ext'].forEach(suffix => require('vm').runInContext(require('fs').readFileSync(path.join(DIR, `data-${name}${suffix}.js`), 'utf8'), bankContext));
+});
+const expectedIds = Array.from(require('vm').runInContext('[...questionBank_CS, ...questionBank_EOI, ...questionBank_II, ...questionBank_CON].map(q => q.id).sort()', bankContext));
+const questions = Object.values(BANK).flat();
+const provisional = questions.filter(q => q.difficultyStatus === 'provisional').length;
+ok('every bank question reaches the page', JSON.stringify(questions.map(q => q.id).sort()) === JSON.stringify(expectedIds), `got ${total}`);
+ok('header reports the bank total', $count.textContent.includes(`${total} questions`), $count.textContent);
 
 const cards = document.querySelectorAll('.card');
 ok('first page renders 30 cards', cards.length === 30, `got ${cards.length}`);
@@ -82,7 +90,7 @@ setTimeout(() => {
     ok('provisional chip exists', !!chip);
     chip.dispatchEvent(new window.Event('click', { bubbles: true }));
     setTimeout(() => {
-      ok('provisional filter yields 238', /^238 of 809$/.test($count.textContent), $count.textContent);
+      ok('provisional filter matches the current bank', $count.textContent === `${provisional} of ${total}`, $count.textContent);
       const badges = document.querySelectorAll('.card .tag-prov');
       const shown = document.querySelectorAll('.card').length;
       ok('every provisional card is badged', badges.length === shown, `${badges.length}/${shown}`);
@@ -93,7 +101,7 @@ setTimeout(() => {
       chip.dispatchEvent(new window.Event('click', { bubbles: true }));
       conf.dispatchEvent(new window.Event('click', { bubbles: true }));
       setTimeout(() => {
-        ok('confirmed filter yields 571', /^571 of 809$/.test($count.textContent), $count.textContent);
+        ok('confirmed filter matches the current bank', $count.textContent === `${total - provisional} of ${total}`, $count.textContent);
         ok('no confirmed card is badged', document.querySelectorAll('.card .tag-prov').length === 0);
 
         const aliasQuestion = Object.values(BANK).flat()
@@ -101,7 +109,7 @@ setTimeout(() => {
         $search.value = aliasQuestion.altIds[0];
         $search.dispatchEvent(new window.Event('input'));
         setTimeout(() => {
-          ok('a retired id finds its canonical question', /^1 of 809$/.test($count.textContent), $count.textContent);
+          ok('a retired id finds its canonical question', $count.textContent === `1 of ${total}`, $count.textContent);
           ok('the result displays the canonical id',
              document.querySelector('.tag-id').textContent.includes(aliasQuestion.id));
 
